@@ -12,8 +12,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/aapb/",
-        "contentSha256": "cd124cefd122846a5c7465f3dac04c1fd36d22c4038cc2fccd42983e7c711103",
-        "fetchedAt": "2026-12-21T17:57:02.412716+00:00",
+        "contentSha256": "ce20510bf0450a555cadcb7cf8a722a289fd4118f54bb907d5668c55d12e9602",
+        "fetchedAt": "2026-12-22T15:54:52.494363+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long AAPL Daily ETF (AAPB)"
       }
@@ -29,8 +29,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AAPL Bear 1X ETF"
       }
@@ -46,8 +46,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AAPL Bull 2X ETF"
       }
@@ -63,8 +63,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.kurvinvest.com/etf/aapy",
-        "contentSha256": "84d733c1d8c3fc6d48d6a649fb4e54bb33f211dc23a0caf5f9582ffa29132afe",
-        "fetchedAt": "2026-12-21T17:57:00.550290+00:00",
+        "contentSha256": "16f0a5c63e7b3e5ee9b3d3d4413e92866a79620ab5b3163a02db5829340707ea",
+        "fetchedAt": "2026-12-22T15:54:50.755503+00:00",
         "method": "official-product-title",
         "text": "Potential Benefits of the Kurv Yield Premium Strategy Apple ETF"
       }
@@ -80,8 +80,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AMD Bear 1X ETF"
       }
@@ -97,8 +97,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/amdl/",
-        "contentSha256": "23cd74f9817478d435e506b74f39d63a2f8fed15a523f64901bbc5c7a82d4248",
-        "fetchedAt": "2026-12-21T17:57:02.441172+00:00",
+        "contentSha256": "2df44634bfa32f2fadfa341db2babf52efc1b21a1d6fa2cd1cc8900a056fe520",
+        "fetchedAt": "2026-12-22T15:54:52.414860+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long AMD Daily ETF (AMDL)"
       }
@@ -114,8 +114,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/amdw/",
-        "contentSha256": "769de7f770484d61d853a67235ba84bb17a1889627a9ba1cd849361ea3ec3cef",
-        "fetchedAt": "2026-12-21T17:57:20.153594+00:00",
+        "contentSha256": "df5e7694e1c4b9027d4e22cec4007cc6c585520f373eed51c383b2cd7963d06d",
+        "fetchedAt": "2026-12-22T15:55:10.106730+00:00",
         "method": "official-product-title",
         "text": "AMD WeeklyPay™ ETF"
       }
@@ -131,8 +131,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/amdy/",
-        "contentSha256": "9eb4c47e147d984bdb0ef70f6e12cb3146a83095d144cd5e7379c5059dad9a98",
-        "fetchedAt": "2026-12-21T17:57:26.332342+00:00",
+        "contentSha256": "10551a83f330c7eae77ce91e5470c7097a7cbb20d837b40c65b260db29c7522e",
+        "fetchedAt": "2026-12-22T15:55:16.630762+00:00",
         "method": "official-product-title",
         "text": "YieldMax AMD Option Income Strategy ETF"
       }
@@ -148,8 +148,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AMD Bull 2X ETF"
       }
@@ -165,8 +165,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/amyy/",
-        "contentSha256": "73c73dc71e3bb160aee6572a8b3eca62c60a339fad64c9b638414c5dfbd1b46c",
-        "fetchedAt": "2026-12-21T17:57:02.956324+00:00",
+        "contentSha256": "4d6c2a2ae90919660e173e69e44236ed97dfc0547d70760c9c88bb1846a3ca6d",
+        "fetchedAt": "2026-12-22T15:54:52.997214+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ AMD ETF (AMYY)"
       }
@@ -182,8 +182,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AMZN Bear 1X ETF"
       }
@@ -199,8 +199,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.kurvinvest.com/etf/amzp",
-        "contentSha256": "e70bc42b57989b2aff49277c728be062f7aad5da9466f23f108b522a0c5a1061",
-        "fetchedAt": "2026-12-21T17:57:00.534574+00:00",
+        "contentSha256": "a7f2e46b8514bed7a4fe7fdbe3272c7b23f5905c3e6320b0614837a49b846c8b",
+        "fetchedAt": "2026-12-22T15:54:50.738960+00:00",
         "method": "official-product-title",
         "text": "Potential Benefits of the Kurv Yield Premium Strategy Amazon ETF"
       }
@@ -216,8 +216,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AMZN Bull 2X ETF"
       }
@@ -233,8 +233,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/amzw/",
-        "contentSha256": "220c65dd2e781cd3700c31009e50a54f0b272cf1e52a518d0a4829fd7c6b5987",
-        "fetchedAt": "2026-12-21T17:57:20.180874+00:00",
+        "contentSha256": "df7ccde652184ece01c752cf9aa2a80f7b9e062d7a96c5117a8b44b6607df52e",
+        "fetchedAt": "2026-12-22T15:55:10.231917+00:00",
         "method": "official-product-title",
         "text": "AMZN WeeklyPay™ ETF"
       }
@@ -250,8 +250,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/amzy/",
-        "contentSha256": "b7716215ca7a32ba32fc088d2f61ea68efeb9536c795695952a2264f196ee177",
-        "fetchedAt": "2026-12-21T17:57:26.354910+00:00",
+        "contentSha256": "e530752d2276256b60783b111243c4b956cad939fe07cf816b61f1ac9a97bdaf",
+        "fetchedAt": "2026-12-22T15:55:16.636151+00:00",
         "method": "official-product-title",
         "text": "YieldMax AMZN Option Income Strategy ETF"
       }
@@ -267,8 +267,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/amzz/",
-        "contentSha256": "da2b592a287ff49eae4ecf9a500ba8207da475ff3a67fa987d9af2942cc63548",
-        "fetchedAt": "2026-12-21T17:57:02.950694+00:00",
+        "contentSha256": "5e6acb77043fb9d06a7f495029171e4785421a5fd9e3c6ae585f3a44684b9999",
+        "fetchedAt": "2026-12-22T15:54:53.287266+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long AMZN Daily ETF (AMZZ)"
       }
@@ -284,8 +284,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/anel/",
-        "contentSha256": "bcff95754eb2ba7ffceb8adb7bf9486b2b0b2a295107d9ccb72aeca0983064be",
-        "fetchedAt": "2026-12-21T17:57:36.837146+00:00",
+        "contentSha256": "65feb322085357275945e3b2e79d250b0106e0354148172679adc4219b622974",
+        "fetchedAt": "2026-12-22T15:55:27.723073+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long ANET (Arista Networks) ETF"
       }
@@ -301,8 +301,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/aply/",
-        "contentSha256": "7f0d9383167684a30bbba82a21583f24ac531aaef082f8f8ffb559dbcb98a35d",
-        "fetchedAt": "2026-12-21T17:57:26.328001+00:00",
+        "contentSha256": "a7427fe92be3c95bfffac8f6a4313a576a369e106386a04469d716c9d5f8a305",
+        "fetchedAt": "2026-12-22T15:55:16.633068+00:00",
         "method": "official-product-title",
         "text": "YieldMax AAPL Option Income Strategy ETF"
       }
@@ -318,8 +318,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/armw/",
-        "contentSha256": "36a90917059420fb6de872918a99892d72bed445c97d0fec0f013e72fe21eda7",
-        "fetchedAt": "2026-12-21T17:57:20.313957+00:00",
+        "contentSha256": "3944de179ed96596cd7a7fdb401a6e671080f286093657a59e514f0b9a004b21",
+        "fetchedAt": "2026-12-22T15:55:10.382006+00:00",
         "method": "official-product-title",
         "text": "ARM WeeklyPay™ ETF"
       }
@@ -335,8 +335,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/avgu/",
-        "contentSha256": "5f71b180ac93865f7d704891f372be445bb7376f485c09ff0d5aeddbf00ebae7",
-        "fetchedAt": "2026-12-21T17:57:03.593816+00:00",
+        "contentSha256": "448a5b6c10b4fa7f8db565e21267319e06265d33a5d9d3bfeb1921d9451651f0",
+        "fetchedAt": "2026-12-22T15:54:53.666509+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long AVGO Daily ETF (AVGU)"
       }
@@ -352,8 +352,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/avgw/",
-        "contentSha256": "5a7ca2f0fa070d7e4d2c66db881e250eb213045292cae05f60d64a5f7ce3cd54",
-        "fetchedAt": "2026-12-21T17:57:20.377356+00:00",
+        "contentSha256": "2d41345978715d1e29a4df6d6e67b6fb8e6132a184f04ddeb95896389255ee46",
+        "fetchedAt": "2026-12-22T15:55:10.436689+00:00",
         "method": "official-product-title",
         "text": "AVGO WeeklyPay™ ETF"
       }
@@ -369,8 +369,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/avgx/",
-        "contentSha256": "df6dab96f3200dc59f7834b640ea8123fafcd4142eae79a4ccff99b5a2a75134",
-        "fetchedAt": "2026-12-21T17:57:37.626841+00:00",
+        "contentSha256": "e808726eecebd3f4686bf59f9676b1c7f50c2e0a08e41d56e8c23d4812b02916",
+        "fetchedAt": "2026-12-22T15:55:28.901606+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long AVGO ETF"
       }
@@ -386,8 +386,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AVGO Bull 2X ETF"
       }
@@ -403,8 +403,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily AVGO Bear 1X ETF"
       }
@@ -420,8 +420,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/avxx/",
-        "contentSha256": "9dec447768898f2e5ffdae2f5b2deb5920dcbda678a676105541b297e1c982ea",
-        "fetchedAt": "2026-12-21T17:57:37.685205+00:00",
+        "contentSha256": "c155f4f3a6feafc70f622aabf80d921cb41af710b6e62eae874da4913f0ae82d",
+        "fetchedAt": "2026-12-22T15:55:29.063162+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long AVAV ETF"
       }
@@ -437,8 +437,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/azyy/",
-        "contentSha256": "fb71238bf10bb20e316b94a5e8262eb89e90fdf9101b5af3c9f36295d2f6f2ba",
-        "fetchedAt": "2026-12-21T17:57:03.627712+00:00",
+        "contentSha256": "31fcdb525ce793d0fce96f5d2172a3bfb4c3ffe0bb8700e3bfb91d8187b85723",
+        "fetchedAt": "2026-12-22T15:54:53.682191+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ AMZN ETF (AZYY)"
       }
@@ -454,8 +454,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/babo/",
-        "contentSha256": "1503ad05dda8648bb99ba10deedc86bed9e36c1baa8a5e3857e59378a056534c",
-        "fetchedAt": "2026-12-21T17:57:26.762063+00:00",
+        "contentSha256": "1fe7df6aacb11927b98bb933255fcb4b282de6ec479d1becce1827b24e26a4a3",
+        "fetchedAt": "2026-12-22T15:55:17.092201+00:00",
         "method": "official-product-title",
         "text": "YieldMax BABA Option Income Strategy ETF"
       }
@@ -488,8 +488,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/babx/",
-        "contentSha256": "c0538d355bd15c676098bce2130d4ec6fb5966c1e7be1acce47f82ccb892904a",
-        "fetchedAt": "2026-12-21T17:57:03.561761+00:00",
+        "contentSha256": "febac80a421e9a9bf15deb6a368497d5fb3f4478ca6e9b779d58ca737cc10961",
+        "fetchedAt": "2026-12-22T15:54:53.866476+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long BABA Daily ETF (BABX)"
       }
@@ -505,8 +505,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/bbyy/",
-        "contentSha256": "d14693443d765b7692f62575ac026a4078f7bb0f481edbbf798360a6334cf59c",
-        "fetchedAt": "2026-12-21T17:57:04.105763+00:00",
+        "contentSha256": "64151a698495046b86b469892638bf4641d8266cad2a34f7fcc201b8f10bb651",
+        "fetchedAt": "2026-12-22T15:54:54.252558+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ BABA ETF (BBYY)"
       }
@@ -522,8 +522,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/bmnu/",
-        "contentSha256": "1f395259ee89c094f324ae98a21b8e5eed0f7fea31e1be58cf1f6592214326eb",
-        "fetchedAt": "2026-12-21T17:57:50.643988+00:00",
+        "contentSha256": "f673d2eb3d09fc4ae8ed5d366de742c3ffaf731ae38ff6b6c436a3d5c87fb560",
+        "fetchedAt": "2026-12-22T15:55:43.724958+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long BMNR Daily Target ETF"
       }
@@ -539,8 +539,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily BA Bull 2X ETF"
       }
@@ -556,8 +556,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/brkc/",
-        "contentSha256": "c695b8da7e06a2bb9a3bbf98d09d4f039c2f059919e96f04530cdde33b83007b",
-        "fetchedAt": "2026-12-21T17:57:26.762442+00:00",
+        "contentSha256": "12b0a3b4c46bd0b20aa0024dfd723985ef829a1924674dcd64865e58f5870a34",
+        "fetchedAt": "2026-12-22T15:55:17.093920+00:00",
         "method": "official-product-title",
         "text": "YieldMax BRK.B Option Income Strategy ETF"
       }
@@ -573,8 +573,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily BRKB Bull 2X ETF"
       }
@@ -607,8 +607,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/coiw/",
-        "contentSha256": "b8bc621b08739b1de2ef72aa7c69a8db7acd003dc9bacba54b2f5e70fdf9fb92",
-        "fetchedAt": "2026-12-21T17:57:20.512323+00:00",
+        "contentSha256": "2c56d6bac5ccc34534917f2a500878233bd5d920ae839755a1a48454728fdcec",
+        "fetchedAt": "2026-12-22T15:55:10.501741+00:00",
         "method": "official-product-title",
         "text": "COIN WeeklyPay™ ETF"
       }
@@ -624,8 +624,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/coni/",
-        "contentSha256": "5dba659beb40df97764b9e7199ed01baef1b59ff786aee1ff4ababfd01bb8dbe",
-        "fetchedAt": "2026-12-21T17:57:04.684317+00:00",
+        "contentSha256": "d61828751d57f38451aad2094a95c12dbc5cd0db88b2d44267ea5ae16bdeff45",
+        "fetchedAt": "2026-12-22T15:54:55.055530+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Short COIN Daily ETF (CONI)"
       }
@@ -641,8 +641,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/conl/",
-        "contentSha256": "a2bed89c616a483a6e338f99fbfe60c4f10b661136f1d550e0d9a5a0c26386b0",
-        "fetchedAt": "2026-12-21T17:57:04.768411+00:00",
+        "contentSha256": "cecdee3e49162c7eff5db57225cc235d0e49e225669495995dfdcde79fdebbc0",
+        "fetchedAt": "2026-12-22T15:54:55.043974+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long COIN Daily ETF (CONL)"
       }
@@ -658,8 +658,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/cony/",
-        "contentSha256": "ad7279547278c6bb74fa07b8071cabd57b79f67cc15d43b1edbac2750e429cbf",
-        "fetchedAt": "2026-12-21T17:57:26.746129+00:00",
+        "contentSha256": "8464a1cf2cc093f7f0c60ce89dd1dfcd6bd89f045d716f0a3662d5315002cbad",
+        "fetchedAt": "2026-12-22T15:55:17.101252+00:00",
         "method": "official-product-title",
         "text": "YieldMax COIN Option Income Strategy ETF"
       }
@@ -692,8 +692,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/coyy/",
-        "contentSha256": "041311f324057bfe5a9ed9fdb9c39d54247d82fe2e591ff63fa69f72c7ad4355",
-        "fetchedAt": "2026-12-21T17:57:05.208024+00:00",
+        "contentSha256": "1e0d5b3901725eedb53af2338593a963c74995f6d99485cef6adaa6d3045ba13",
+        "fetchedAt": "2026-12-22T15:54:55.463790+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ COIN ETF (COYY)"
       }
@@ -709,8 +709,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/crco/",
-        "contentSha256": "cc601d62226f369743daeca6ec962aabc3665883898110bfa9634dae15e96fd8",
-        "fetchedAt": "2026-12-21T17:57:26.805770+00:00",
+        "contentSha256": "a66f78e9b609602867e49d9de8c01974b633118688eaf69bdda2631b77259fb0",
+        "fetchedAt": "2026-12-22T15:55:17.089978+00:00",
         "method": "official-product-title",
         "text": "YieldMax CRCL Option Income Strategy ETF"
       }
@@ -726,8 +726,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/crsh/",
-        "contentSha256": "19dd8b8c65301cc5704cf8ef6e36de13bae7e23b05d5662f1bcb7d0fe0e7ada5",
-        "fetchedAt": "2026-12-21T17:57:27.218028+00:00",
+        "contentSha256": "1fc39848abf4af39ebdbf16aba0bf428159b2613ffa85f02ab6b6bae6ed03000",
+        "fetchedAt": "2026-12-22T15:55:17.531478+00:00",
         "method": "official-product-title",
         "text": "YieldMax Short TSLA Option Income Strategy ETF"
       }
@@ -743,8 +743,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/crwl/",
-        "contentSha256": "683ce78142a5103c651d3c09b403422a9621858182bb14858d72c5d1d8b8e5f2",
-        "fetchedAt": "2026-12-21T17:57:05.225425+00:00",
+        "contentSha256": "6302165e045d9e3d1dda1221d1550e151b569dd35d62517b307e9ff1530e5166",
+        "fetchedAt": "2026-12-22T15:54:55.563463+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long CRWD Daily ETF (CRWL)"
       }
@@ -760,8 +760,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/cry/",
-        "contentSha256": "95686e8b8f6bed09d149291a9023b6b1d75b5aef58a74050794cc959b474e5fc",
-        "fetchedAt": "2026-12-21T17:57:05.388986+00:00",
+        "contentSha256": "a0ca5d21db9f607361f896432119bb19ec5b043a678a7dbe7004ba8a8644d0be",
+        "fetchedAt": "2026-12-22T15:54:55.640967+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ CRCL ETF (CRY)"
       }
@@ -777,8 +777,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily CSCO Bull 2X ETF"
       }
@@ -794,8 +794,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily CSCO Bear 1X ETF"
       }
@@ -811,8 +811,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/cvny/",
-        "contentSha256": "5781475f2019f7f4e34573df2e017113d40d5c23970a6fbad660fbef4580dcc8",
-        "fetchedAt": "2026-12-21T17:57:27.192263+00:00",
+        "contentSha256": "d55534ead4608e3fdfdd88d4e947438a638e80aca4aa04f9b03649118c2d61d4",
+        "fetchedAt": "2026-12-22T15:55:17.518287+00:00",
         "method": "official-product-title",
         "text": "YieldMax CVNA Option Income Strategy ETF"
       }
@@ -828,8 +828,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/cwy/",
-        "contentSha256": "278f0a68373351fe5bdf5452a7de5794c9eee3cb09b6eaea56080df4faf0bd16",
-        "fetchedAt": "2026-12-21T17:57:05.317336+00:00",
+        "contentSha256": "6c79adfcee94ad04a267f715dbee222ab6aa06d3d5db9478d83f966bd8f63883",
+        "fetchedAt": "2026-12-22T15:54:55.651247+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ CRWV ETF (CWY)"
       }
@@ -845,8 +845,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/dips/",
-        "contentSha256": "567523ef05f8bd68c5009206fdae1cd94bfb0f031ca582c19a77b8047dc0d214",
-        "fetchedAt": "2026-12-21T17:57:27.195029+00:00",
+        "contentSha256": "cf7e56f21da65d07d349115c56578723e59b9b6c0223df4000a72d20defdc03b",
+        "fetchedAt": "2026-12-22T15:55:17.515942+00:00",
         "method": "official-product-title",
         "text": "YieldMax Short NVDA Option Income Strategy ETF"
       }
@@ -862,8 +862,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/dlll/",
-        "contentSha256": "db20390167c7122605ffa5f09f4b395d76d94ad2fba9228e21a8a84bdb79626f",
-        "fetchedAt": "2026-12-21T17:57:05.842006+00:00",
+        "contentSha256": "83ceb7a5ffb7c952d939b9f85cd3eb90a36b4b63d756fe0b7d841fb42abc0eec",
+        "fetchedAt": "2026-12-22T15:54:56.107656+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long DELL Daily ETF (DLLL)"
       }
@@ -879,8 +879,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/dray/",
-        "contentSha256": "3f2bb57ff274cd30b53f21dd8c002146d46695dd8bacaec3dc0199a80fca1563",
-        "fetchedAt": "2026-12-21T17:57:27.210484+00:00",
+        "contentSha256": "702b510288d267cc0fc60d75ccda17a9626881dddcb1fd009c34ecc08b5a8e1d",
+        "fetchedAt": "2026-12-22T15:55:17.511791+00:00",
         "method": "official-product-title",
         "text": "YieldMax DKNG Option Income Strategy ETF"
       }
@@ -896,8 +896,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily LLY Bull 2X ETF"
       }
@@ -913,8 +913,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/fbl/",
-        "contentSha256": "29764fe2116cac0abbfda02ebd031e422df63e24dd4e45f3522ec98fb1ece450",
-        "fetchedAt": "2026-12-21T17:57:06.381600+00:00",
+        "contentSha256": "056db54763c7ce1d5a96d4af3c75c95ef14d73e0bfbb034b87e1649911614f6f",
+        "fetchedAt": "2026-12-22T15:54:56.543063+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long META Daily ETF (FBL)"
       }
@@ -930,8 +930,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/fby/",
-        "contentSha256": "47a14505a749166b856243c9402bdfee2fad469ae83edc576d0683e87e6a93f0",
-        "fetchedAt": "2026-12-21T17:57:27.616593+00:00",
+        "contentSha256": "84e3a1b4c89f9d092804fa45e8b7c3a42cfe98c47165e4c0ae1bb59f551589fb",
+        "fetchedAt": "2026-12-22T15:55:17.947820+00:00",
         "method": "official-product-title",
         "text": "YieldMax META Option Income Strategy ETF"
       }
@@ -947,8 +947,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/fbyy/",
-        "contentSha256": "6c610ed41ba1a41d74df633e288807760865fb48cf718d21586b03f61f157446",
-        "fetchedAt": "2026-12-21T17:57:06.742027+00:00",
+        "contentSha256": "e0fcf05e47339716c7a28727d987149b6ad4a5b36f442443a5ac7e2bd421167f",
+        "fetchedAt": "2026-12-22T15:54:56.762837+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ META ETF (FBYY)"
       }
@@ -964,8 +964,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/fiat/",
-        "contentSha256": "83c38f54c5dd434c19fca14160a676b914e04eeaef3af1ca29c8662dfd30a3b6",
-        "fetchedAt": "2026-12-21T17:57:27.661457+00:00",
+        "contentSha256": "9467ced61061ca2d575bbabaad0801f163ee5cb9cb5c2204cedea6851a5cdfa4",
+        "fetchedAt": "2026-12-22T15:55:17.923102+00:00",
         "method": "official-product-title",
         "text": "YieldMax Short COIN Option Income Strategy ETF"
       }
@@ -981,8 +981,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily GOOGL Bull 2X ETF"
       }
@@ -998,8 +998,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily GOOGL Bear 1X ETF"
       }
@@ -1015,8 +1015,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/gmey/",
-        "contentSha256": "6b98e2683cb91b0c294ec55141cba02cafdee4a4c43ec62753df813508ae82db",
-        "fetchedAt": "2026-12-21T17:57:27.660053+00:00",
+        "contentSha256": "37a4c49e99d77520ee93a33f1ea1a69362b281c1f2cc5bd3a78e1f2fe4493444",
+        "fetchedAt": "2026-12-22T15:55:17.980083+00:00",
         "method": "official-product-title",
         "text": "YieldMax GME Option Income Strategy ETF"
       }
@@ -1032,8 +1032,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.kurvinvest.com/etf/goop",
-        "contentSha256": "8049c9aefad37de295c8e2e902bdbdcd7df47c0bff9ce64ebe55410af06a7881",
-        "fetchedAt": "2026-12-21T17:57:00.534303+00:00",
+        "contentSha256": "e3497fa9a591d933cbdd02e36020aa6e8af6cac0b6ae9c5d9ca2874da61eeb80",
+        "fetchedAt": "2026-12-22T15:54:50.758526+00:00",
         "method": "official-product-title",
         "text": "Potential Benefits of the Kurv Yield Premium Strategy Google ETF"
       }
@@ -1049,8 +1049,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/goow/",
-        "contentSha256": "86ca1ecccf96dbe698f6b055d662c14582e7d331774bf0a3ed5e4f15c0025442",
-        "fetchedAt": "2026-12-21T17:57:20.697982+00:00",
+        "contentSha256": "79378ea3117b0b6f7ce8b715c3f852a57ff9088fbd539985192a3483515c9983",
+        "fetchedAt": "2026-12-22T15:55:10.800673+00:00",
         "method": "official-product-title",
         "text": "GOOGL WeeklyPay™ ETF"
       }
@@ -1066,8 +1066,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/gooy/",
-        "contentSha256": "ebe994bdbdbe6718f7a3373a6e3f687ad4c0469a66a6f4ccc26d1ce28e33fd57",
-        "fetchedAt": "2026-12-21T17:57:27.663757+00:00",
+        "contentSha256": "aaa78ad8712037d3e10222751a95307c9324cdf49fa9413baf223a88edff897f",
+        "fetchedAt": "2026-12-22T15:55:17.981756+00:00",
         "method": "official-product-title",
         "text": "YieldMax GOOGL Option Income Strategy ETF"
       }
@@ -1083,8 +1083,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/himz/",
-        "contentSha256": "2eecbaf84847fe5880b8898a553679e0071f114dc6ed33c8f0adb812f0cf49b9",
-        "fetchedAt": "2026-12-21T17:57:38.643122+00:00",
+        "contentSha256": "b7f7ce749a6ffd1079392e427fd7ff10bbb5c646d55893f99ff731485d596c03",
+        "fetchedAt": "2026-12-22T15:55:30.131215+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long HIMS ETF"
       }
@@ -1100,8 +1100,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/hiyy/",
-        "contentSha256": "c6a87b47e85b967734785736ceb82e914084f70e3181b4dac604e841e4579da6",
-        "fetchedAt": "2026-12-21T17:57:28.048244+00:00",
+        "contentSha256": "652ec23de8948c50c2206e5b7eea7037de3473a518c0a732c7208909593f142d",
+        "fetchedAt": "2026-12-22T15:55:18.364897+00:00",
         "method": "official-product-title",
         "text": "YieldMax HIMS Option Income Strategy ETF"
       }
@@ -1117,8 +1117,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/hmyy/",
-        "contentSha256": "6f35b8ae475a1e8c1d7dd32c4470475918ea3d178bf7ddfdf060899a309ec03a",
-        "fetchedAt": "2026-12-21T17:57:07.664953+00:00",
+        "contentSha256": "7794eda156fc6f9b710b534eb77fae3f9c3b0df4402921c399b6e575374fd2a0",
+        "fetchedAt": "2026-12-22T15:54:57.395892+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ HIMS ETF (HMYY)"
       }
@@ -1134,8 +1134,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/hoow/",
-        "contentSha256": "79d2239a767f857af4dfe78968c61b68139431c88ef945935a22be3f3a913680",
-        "fetchedAt": "2026-12-21T17:57:20.844189+00:00",
+        "contentSha256": "e5f2cf55e5f5e82745850017dfe7627ac336c91e0e819eaa875febde20fee27e",
+        "fetchedAt": "2026-12-22T15:55:10.873438+00:00",
         "method": "official-product-title",
         "text": "HOOD WeeklyPay™ ETF"
       }
@@ -1151,8 +1151,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/hoox/",
-        "contentSha256": "37631f50c3b4c5d95d6638ae2cec30c851de0d93cfe4384857c18b86a3beb024",
-        "fetchedAt": "2026-12-21T17:57:38.696258+00:00",
+        "contentSha256": "69d66e25bde575da6ad1c213f32ca737b36d3c0836d22e133068d5733dedf61c",
+        "fetchedAt": "2026-12-22T15:55:30.201684+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long HOOD ETF"
       }
@@ -1168,8 +1168,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/hooy/",
-        "contentSha256": "c6fb55f3a5d9aaf99dbe3d48c9eb455112384c7ec90ee3b890c77bb19dc8696f",
-        "fetchedAt": "2026-12-21T17:57:28.200520+00:00",
+        "contentSha256": "6a39b8ec9111961ec8c059766cab6c99cd057cbf0a613f73b075648d3b51cde6",
+        "fetchedAt": "2026-12-22T15:55:18.375316+00:00",
         "method": "official-product-title",
         "text": "YieldMax HOOD Option Income Strategy ETF"
       }
@@ -1185,8 +1185,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/hoyy/",
-        "contentSha256": "373a2be613b62e65f677dd29e27f804bdccd395b54dd583f1aef75385d174ae7",
-        "fetchedAt": "2026-12-21T17:57:07.637819+00:00",
+        "contentSha256": "853aec76a5ed8eb0e3fab8d253d046a9250c2ca7ecb6bf7224086dd0e74b9f99",
+        "fetchedAt": "2026-12-22T15:54:57.443255+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ HOOD ETF (HOYY)"
       }
@@ -1202,8 +1202,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/intw/",
-        "contentSha256": "f2d6229b92cef3f124fc00952db48315943bc3f7b0fba25224b461121d8b6727",
-        "fetchedAt": "2026-12-21T17:57:08.128439+00:00",
+        "contentSha256": "60f6d2f000f050a6c3d5ddf7f1d32aa42613cd58787be9064fc3779a1eb39e54",
+        "fetchedAt": "2026-12-22T15:54:57.872132+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long INTC Daily ETF (INTW)"
       }
@@ -1219,8 +1219,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/ionl/",
-        "contentSha256": "a57ff3b445db3f8aef8c54f56c94a273d4477f5b1e74355ef645a78935f1065f",
-        "fetchedAt": "2026-12-21T17:57:08.210735+00:00",
+        "contentSha256": "1eb20315a8750ec595d2720e75880cfcd789afc411db942b0bae5568243e6da8",
+        "fetchedAt": "2026-12-22T15:54:57.968358+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long IONQ Daily ETF (IONL)"
       }
@@ -1236,8 +1236,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/ionx/",
-        "contentSha256": "7b501fd605f441ea4cb4f06b2fb492acc482cc3afd32ed37a207aff9b9ad9ab8",
-        "fetchedAt": "2026-12-21T17:57:39.037346+00:00",
+        "contentSha256": "01537e88f42442a79d3ce75b9a24ad13c3bbb15734379dbec82e00323539823b",
+        "fetchedAt": "2026-12-22T15:55:30.385118+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long IONQ ETF"
       }
@@ -1253,8 +1253,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/ionz/",
-        "contentSha256": "e850c4f892dd2c83e9dab5cc0e9961d2d262c17657a74e229590c1f25bc3fcff",
-        "fetchedAt": "2026-12-21T17:57:39.118617+00:00",
+        "contentSha256": "ac458c3371dc0e8acd2aeb82d1652a27e344114916755b1d44ba33f1221b2173",
+        "fetchedAt": "2026-12-22T15:55:30.638412+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short IONQ ETF"
       }
@@ -1270,8 +1270,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/ioyy/",
-        "contentSha256": "5cfc2eab70046c4cdf63d0c99d20abcdf9a5375a90355998cc09c57d27fda38e",
-        "fetchedAt": "2026-12-21T17:57:08.237511+00:00",
+        "contentSha256": "f225a9018035f1b0aaf79ff21162b91c66161a1f49e6d8efee619ff24db9c5b1",
+        "fetchedAt": "2026-12-22T15:54:58.043969+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ IONQ ETF (IOYY)"
       }
@@ -1287,8 +1287,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/isul/",
-        "contentSha256": "6044fccfa0416a9f9c8ac5c89aef3ea07baad9621c990ecb3f8e057b27fd26af",
-        "fetchedAt": "2026-12-21T17:57:08.742996+00:00",
+        "contentSha256": "708e47f72432e467ed181105f148640b8e4d4efe0da658e5ee89b315482fa3e1",
+        "fetchedAt": "2026-12-22T15:54:58.409130+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long ISRG Daily ETF (ISUL)"
       }
@@ -1304,8 +1304,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/llyx/",
-        "contentSha256": "b537b462056cb080ec771f6c892615d0b0e29971e62bfc6d2ef8981da86d06fd",
-        "fetchedAt": "2026-12-21T17:57:39.673628+00:00",
+        "contentSha256": "8d88291dd5b1d4fdc3a663e7be607f14691b69594ae6a7c9e1a88b21ff9fe3cc",
+        "fetchedAt": "2026-12-22T15:55:31.122992+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long LLY ETF"
       }
@@ -1321,8 +1321,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily LMT Bull 2X ETF"
       }
@@ -1338,8 +1338,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/maay/",
-        "contentSha256": "52179e54964e29b6e475e14c39058054e8db7a6248e0dfce1c54cef9e4a4b794",
-        "fetchedAt": "2026-12-21T17:57:09.082731+00:00",
+        "contentSha256": "e37fbc39a0326f4832d7e9c71a23dc2aaa3f1d9b0e2dd671395ca7f3372d8f97",
+        "fetchedAt": "2026-12-22T15:54:58.523044+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ MARA ETF (MAAY)"
       }
@@ -1355,8 +1355,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/maro/",
-        "contentSha256": "440a332005b3d86f73dfc012359134584a686fa1448a9a464e9bc322e7d22356",
-        "fetchedAt": "2026-12-21T17:57:28.456175+00:00",
+        "contentSha256": "536aa55a0cd972a4a6e7103ba5e5f3dd6f4f1f75ecba175b95f704d37090f748",
+        "fetchedAt": "2026-12-22T15:55:18.789237+00:00",
         "method": "official-product-title",
         "text": "YieldMax MARA Option Income Strategy ETF"
       }
@@ -1372,8 +1372,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily META Bear 1X ETF"
       }
@@ -1389,8 +1389,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily META Bull 2X ETF"
       }
@@ -1406,8 +1406,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/metw/",
-        "contentSha256": "cfa928d8f70d6a8620549f7cb8cd3930215786439afa2c037a40bb99e22bbf69",
-        "fetchedAt": "2026-12-21T17:57:20.904082+00:00",
+        "contentSha256": "798fae96ab776c55b58c665f1b73550326bd74e6ddf3aa4c24151a6ef97b619f",
+        "fetchedAt": "2026-12-22T15:55:10.946061+00:00",
         "method": "official-product-title",
         "text": "META WeeklyPay™ ETF"
       }
@@ -1423,8 +1423,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/mral/",
-        "contentSha256": "402d177fd0fadc289d4ce3a37bbc1356d4842b406a86dc2900171b17a7250483",
-        "fetchedAt": "2026-12-21T17:57:09.269703+00:00",
+        "contentSha256": "350b1adf8dbe6f58458f007ef1fba5da8ce0de5767d65c5c646c8e487328f1e7",
+        "fetchedAt": "2026-12-22T15:54:59.057400+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long MARA Daily ETF (MRAL)"
       }
@@ -1440,8 +1440,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/mrny/",
-        "contentSha256": "4792e380dcc26f4d54d059b4734078253b69325e5f539f928a1100b4601a148a",
-        "fetchedAt": "2026-12-21T17:57:28.673856+00:00",
+        "contentSha256": "dd54a8704d71137733daa70635e3f5c9f83df3537e65af2c5d6b7c57ddb41fff",
+        "fetchedAt": "2026-12-22T15:55:18.768056+00:00",
         "method": "official-product-title",
         "text": "YieldMax MRNA Option Income Strategy ETF"
       }
@@ -1474,8 +1474,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily MSFT Bear 1X ETF"
       }
@@ -1491,8 +1491,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/msfl/",
-        "contentSha256": "fb8c9e0d3fc5449742a16bb92641dea1dee84536b008ad54383656f2ce57809d",
-        "fetchedAt": "2026-12-21T17:57:09.355617+00:00",
+        "contentSha256": "3280b7c2e1fd485278ad25e8a0b94d2b63fa57bdd836e138b8fac6c03d246841",
+        "fetchedAt": "2026-12-22T15:54:59.083863+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long MSFT Daily ETF (MSFL)"
       }
@@ -1508,8 +1508,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/msfo/",
-        "contentSha256": "6968ea43604c9a6621f2d323151c767beba582aee49e9fd2f3b584dc14be2a1a",
-        "fetchedAt": "2026-12-21T17:57:28.665688+00:00",
+        "contentSha256": "64daa01432904c8e302713e939da860ca644df8cc3c9e1dec0b81768864ebb11",
+        "fetchedAt": "2026-12-22T15:55:18.851209+00:00",
         "method": "official-product-title",
         "text": "YieldMax MSFT Option Income Strategy ETF"
       }
@@ -1525,8 +1525,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily MSFT Bull 2X ETF"
       }
@@ -1542,8 +1542,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/msfw/",
-        "contentSha256": "ed7fd951209ef07ea65f7bb2daa546bff1e5be34f7c9e96c9b685df7c3c436e2",
-        "fetchedAt": "2026-12-21T17:57:20.988530+00:00",
+        "contentSha256": "3f7369a259601a4c7d118e224868d07a8009857a7bd0cbb33cbbd597cd099083",
+        "fetchedAt": "2026-12-22T15:55:11.149614+00:00",
         "method": "official-product-title",
         "text": "MSFT WeeklyPay™ ETF"
       }
@@ -1559,8 +1559,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.kurvinvest.com/etf/msfy",
-        "contentSha256": "95be2820fe6ce72e447eb45c72315df731f243ca51deccf9596d95c17994c963",
-        "fetchedAt": "2026-12-21T17:57:00.560865+00:00",
+        "contentSha256": "7480ceeeddaacff8fa15af23a54395a14c2a7001326cf13e62691e0ce068aaa3",
+        "fetchedAt": "2026-12-22T15:54:50.779975+00:00",
         "method": "official-product-title",
         "text": "Potential Benefits of the Kurv Yield Premium Strategy Microsoft ETF"
       }
@@ -1576,8 +1576,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/msst/",
-        "contentSha256": "5f838b096c55230ba46cb032996abb1c7a2dd9c385434598ca94dd5cfd2d967a",
-        "fetchedAt": "2026-12-21T17:57:32.017510+00:00",
+        "contentSha256": "f733552f1b72220641a83d1c099fc3d61979340c83ea080d63d3091c11cf0562",
+        "fetchedAt": "2026-12-22T15:55:22.224614+00:00",
         "method": "official-product-title",
         "text": "YieldMax MSTR Performance & Distribution Target 25™ ETF"
       }
@@ -1593,8 +1593,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/mst/",
-        "contentSha256": "785485bef5653f83670ef3d0d7167c984af3083be019564d4f7896fc8163a166",
-        "fetchedAt": "2026-12-21T17:57:40.147919+00:00",
+        "contentSha256": "2304255a853ee19586b21284f83200febe0bbc8d164c0e0cfaf53063fbc5ac53",
+        "fetchedAt": "2026-12-22T15:55:31.635843+00:00",
         "method": "official-product-title",
         "text": "Defiance Leveraged Long + Income MSTR ETF"
       }
@@ -1610,8 +1610,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/mstp/",
-        "contentSha256": "a5957f0e80c751c68eb1220e224646c844423a982b5ea893f229f6b9b903bc4b",
-        "fetchedAt": "2026-12-21T17:57:09.811356+00:00",
+        "contentSha256": "84272f0b7699460290a5502ace5d15085bacf6b1cb8a9faa9d33485c3e526f8d",
+        "fetchedAt": "2026-12-22T15:54:59.549782+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long MSTR Daily ETF (MSTP)"
       }
@@ -1627,8 +1627,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/mstu/",
-        "contentSha256": "784bfb3367573d6cc1a4943c76de9277f92fdbde19aa26bfed2e5d50a98b7773",
-        "fetchedAt": "2026-12-21T17:57:49.932660+00:00",
+        "contentSha256": "882836fa6f70de7a1949fd37798c528328406fc38da24e3ee096e1f1c82a9d41",
+        "fetchedAt": "2026-12-22T15:55:43.023159+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long MSTR Daily Target ETF"
       }
@@ -1644,8 +1644,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/mstw/",
-        "contentSha256": "456c88356dbfe946e62841b2a9f6c5b8600c2e1db653d2bda3289ca145190aa4",
-        "fetchedAt": "2026-12-21T17:57:21.065995+00:00",
+        "contentSha256": "e409da01dcf7a8fb9aa4bfee60c16665ee25553aedbe9ece528c76bb138d20b0",
+        "fetchedAt": "2026-12-22T15:55:11.318332+00:00",
         "method": "official-product-title",
         "text": "MSTR WeeklyPay™ ETF"
       }
@@ -1661,8 +1661,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/mstx/",
-        "contentSha256": "fceb79170a362d8d32dc9d7c91da71239ea7c67467900c494508f63a6d71436e",
-        "fetchedAt": "2026-12-21T17:57:40.291313+00:00",
+        "contentSha256": "4b3fd48182525e770f19c05a3e0213a59b51078011e55626850a5d3fe3ff0048",
+        "fetchedAt": "2026-12-22T15:55:31.647526+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long MSTR ETF"
       }
@@ -1678,8 +1678,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/msty/",
-        "contentSha256": "4f5a8f1cab34fe7e1aa0a69ad1833032a95fe3c2909eeb97a806f54101544363",
-        "fetchedAt": "2026-12-21T17:57:28.673300+00:00",
+        "contentSha256": "c4b8ecbd892058201718332a977267bcc205eaa8532af01e8af8ad05aaf900e0",
+        "fetchedAt": "2026-12-22T15:55:18.854522+00:00",
         "method": "official-product-title",
         "text": "YieldMax MSTR Option Income Strategy ETF"
       }
@@ -1695,8 +1695,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/mtyy/",
-        "contentSha256": "58b88ac55f727dfe248e90f6ed1a4dce0fd72b3ae2ddb65458a51753afe520ab",
-        "fetchedAt": "2026-12-21T17:57:10.244072+00:00",
+        "contentSha256": "669f2f01164920a03211db6795489befc3f255e6e9a98ab5f1db938fe334b996",
+        "fetchedAt": "2026-12-22T15:54:59.651434+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ MSTR ETF (MTYY)"
       }
@@ -1712,8 +1712,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily MU Bear 1X ETF"
       }
@@ -1729,8 +1729,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/mull/",
-        "contentSha256": "21a51f5f49118828f2e6c5ed4726edfde8fb01a749b07ecbcfebcfb010608068",
-        "fetchedAt": "2026-12-21T17:57:09.893810+00:00",
+        "contentSha256": "ff427a2a610463773100d737c24a024e44c2a650ff255dffd0990b7c6c0f6379",
+        "fetchedAt": "2026-12-22T15:54:59.702321+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long MU Daily ETF (MULL)"
       }
@@ -1746,8 +1746,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily MU Bull 2X ETF"
       }
@@ -1763,8 +1763,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/muyy/",
-        "contentSha256": "05ee261ac027a2a21e1f9f49aa416f4d54c4a4b9817164a12556fa2fbcdf1d76",
-        "fetchedAt": "2026-12-21T17:57:10.247959+00:00",
+        "contentSha256": "12eddbd55cd56b06cf749b02a97fbde73cc27466dd3a65f932bc3bea8bb64535",
+        "fetchedAt": "2026-12-22T15:54:59.771136+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ MU ETF (MUYY)"
       }
@@ -1780,8 +1780,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/mvll/",
-        "contentSha256": "8191b5b667d3481b33999775b137d85c8bd391c141983b23d67b23dbf32d7851",
-        "fetchedAt": "2026-12-21T17:57:10.353960+00:00",
+        "contentSha256": "3327b16252b3b3ecc9275d07764d77260e77067d8335cbe6e27e0478856ac70e",
+        "fetchedAt": "2026-12-22T15:55:00.470378+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long MRVL Daily ETF (MVLL)"
       }
@@ -1797,8 +1797,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/nbil/",
-        "contentSha256": "0531b4f8a2aad54490c6a2b8129753b8c88161438f359c3be55bc98e1596fd2b",
-        "fetchedAt": "2026-12-21T17:57:10.451393+00:00",
+        "contentSha256": "2ecd239ef001feebd8d6f679dbd9d91a5ce4dc74a4970493cf30f566ee0187b5",
+        "fetchedAt": "2026-12-22T15:55:00.210101+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long NBIS Daily ETF (NBIL)"
       }
@@ -1814,8 +1814,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.kurvinvest.com/etf/nflp",
-        "contentSha256": "6c1c62c1628bb3c85ed8df42358014395d6fce2666a68aa7a4760c00d9227bef",
-        "fetchedAt": "2026-12-21T17:57:00.893444+00:00",
+        "contentSha256": "bfde12e1636ac118ffb8138d5c43f860cce24663e2bc69e053ab0e86b36c7383",
+        "fetchedAt": "2026-12-22T15:54:51.108241+00:00",
         "method": "official-product-title",
         "text": "Potential Benefits of the Kurv Yield Premium Strategy Netflix ETF"
       }
@@ -1848,8 +1848,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/nfly/",
-        "contentSha256": "1f1af3b778f7dbc4eab3a51f6c88e59e481dee7e29c3b6de69efbef3bf32c2f5",
-        "fetchedAt": "2026-12-21T17:57:29.070424+00:00",
+        "contentSha256": "e8ba761bafac44b247d83debd506b89dc4a1a332d1d12a66991bbcd420a9039d",
+        "fetchedAt": "2026-12-22T15:55:19.259455+00:00",
         "method": "official-product-title",
         "text": "YieldMax NFLX Option Income Strategy ETF"
       }
@@ -1865,8 +1865,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily NFLX Bull 2X ETF"
       }
@@ -1882,8 +1882,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily NFLX Bear 1X ETF"
       }
@@ -1899,8 +1899,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/nowl/",
-        "contentSha256": "98082e0e81980dc1f4da8e51c293392f96b45546a33f87b91a3b4d2eec883b82",
-        "fetchedAt": "2026-12-21T17:57:10.760419+00:00",
+        "contentSha256": "1f66d18e718ae75b4e2c291b6688ac6d41098b15355c70b5c4270df189f45549",
+        "fetchedAt": "2026-12-22T15:55:00.427852+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long NOW Daily ETF (NOWL)"
       }
@@ -1916,8 +1916,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/nvd/",
-        "contentSha256": "1923d088ddedbe12e833fc93686a2f51d0dd8002ba15546e3a22dbbfec50e40e",
-        "fetchedAt": "2026-12-21T17:57:11.046829+00:00",
+        "contentSha256": "79975c4d02b2bc6632b8fe88041d8118d539ff2d31768a83cc01f51bbe60e722",
+        "fetchedAt": "2026-12-22T15:55:00.936778+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Short NVDA Daily ETF (NVD)"
       }
@@ -1933,8 +1933,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily NVDA Bear 1X ETF"
       }
@@ -1950,8 +1950,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/nvdl/",
-        "contentSha256": "fffe6959ad9bc3d250149fbc4e2e2d7cfa4fcd53386c6af9e6002ae519186265",
-        "fetchedAt": "2026-12-21T17:57:11.376029+00:00",
+        "contentSha256": "d36faef69380326407fb9ef5d5fec9f27fc773d32e41d2db9fef87c1d8e6bdc5",
+        "fetchedAt": "2026-12-22T15:55:01.027442+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long NVDA Daily ETF (NVDL)"
       }
@@ -1967,8 +1967,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily NVDA Bull 2X ETF"
       }
@@ -1984,8 +1984,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/nvdw/",
-        "contentSha256": "231f803eb2b1d657bf682a26690dbfacf42a9fefef23e6e792cf0630af0411bc",
-        "fetchedAt": "2026-12-21T17:57:21.212940+00:00",
+        "contentSha256": "3939fa87cbed7e96f8f60178cc10f8493ee5289919753dabca7aa5aa084ee037",
+        "fetchedAt": "2026-12-22T15:55:11.340081+00:00",
         "method": "official-product-title",
         "text": "NVDA WeeklyPay™ ETF"
       }
@@ -2001,8 +2001,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/nvdy/",
-        "contentSha256": "5333db238ab59cfb0895fd2b60f8d0c38b5c63b03e5d647394b865ecb62d82df",
-        "fetchedAt": "2026-12-21T17:57:29.153125+00:00",
+        "contentSha256": "2b602e515ef030b91124d84a9da81ce83a40f453598406bd2639f3cf3e0348b8",
+        "fetchedAt": "2026-12-22T15:55:19.256754+00:00",
         "method": "official-product-title",
         "text": "YieldMax NVDA Option Income Strategy ETF"
       }
@@ -2018,8 +2018,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/nvii/",
-        "contentSha256": "3b0cc83a40d8ce90802a90d6d63b31d90c457113f8de76087961a73bc1dfe43f",
-        "fetchedAt": "2026-12-21T17:57:49.175006+00:00",
+        "contentSha256": "6f43136dd914c5028bdf30483aa7e5b58d39b2fd6f891eb27eadff019007549e",
+        "fetchedAt": "2026-12-22T15:55:42.165427+00:00",
         "method": "official-product-title",
         "text": "NVII - REX NVIDIA Enhanced Growth & Income ETF"
       }
@@ -2035,8 +2035,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/nvit/",
-        "contentSha256": "eb054d44391aa86fe2ea60c04b100d477e45ecbabc0c62706fd49cbcba61fff5",
-        "fetchedAt": "2026-12-21T17:57:32.102709+00:00",
+        "contentSha256": "ab02b8b2deb77dbc9776cff9cbb293c68629eb85300a9b60d89414dc669cb549",
+        "fetchedAt": "2026-12-22T15:55:22.341622+00:00",
         "method": "official-product-title",
         "text": "YieldMax NVDA Performance & Distribution Target 25™ ETF"
       }
@@ -2052,8 +2052,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/nvyy/",
-        "contentSha256": "df59f68dccb67319e87b3400e40d7e5a1312b5dbf0e3de846c1256bb3fc62452",
-        "fetchedAt": "2026-12-21T17:57:11.428404+00:00",
+        "contentSha256": "37c9efd1d33a26553b87b9f1bc286cf86425beef6cf477a405c7db3ff3b7c66b",
+        "fetchedAt": "2026-12-22T15:55:01.060584+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ NVDA ETF (NVYY)"
       }
@@ -2069,8 +2069,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/okll/",
-        "contentSha256": "178739e9f52476e2458eac0be14c58ed796cda8fee423e9fead4c966b5eb7246",
-        "fetchedAt": "2026-12-21T17:57:40.634644+00:00",
+        "contentSha256": "f9b1f0e7a116792e0c30c2e4974e30912cd6ccab6feba9388ed18063c0cd5d66",
+        "fetchedAt": "2026-12-22T15:55:32.122683+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long OKLO ETF"
       }
@@ -2086,8 +2086,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/orcx/",
-        "contentSha256": "adb621b135fc8a6a3329ff93c4eed1c661c893efbfb4340a5d7ea5d9a8aa477d",
-        "fetchedAt": "2026-12-21T17:57:40.882795+00:00",
+        "contentSha256": "ad6b6bcbd180e21225f66ee4121ef31117c0d6a8825d34027e48fc2d85c9c89b",
+        "fetchedAt": "2026-12-22T15:55:32.277888+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long ORCL ETF"
       }
@@ -2103,8 +2103,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily PANW Bear 1X ETF"
       }
@@ -2120,8 +2120,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily PANW Bull 2X ETF"
       }
@@ -2137,8 +2137,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/pddl/",
-        "contentSha256": "8804eb7b283c96f617c1ece8c848f0ed8d07c6487f1e336fa58729add21ccaac",
-        "fetchedAt": "2026-12-21T17:57:11.519612+00:00",
+        "contentSha256": "a9b614829aa2c0bb8dfce5cbdd81a30747090d07fd5768dc7ecc4960f0ed435a",
+        "fetchedAt": "2026-12-22T15:55:01.336190+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long PDD Daily ETF (PDDL)"
       }
@@ -2154,8 +2154,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily PLTR Bear 1X ETF"
       }
@@ -2171,8 +2171,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily PLTR Bull 2X ETF"
       }
@@ -2188,8 +2188,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/pltw/",
-        "contentSha256": "80cbc22f48b12d187d85cef149227cac8b378ae3ca53124705f06b886aedd0e6",
-        "fetchedAt": "2026-12-21T17:57:21.292658+00:00",
+        "contentSha256": "2570275d721ef1a1da4afb77c669e19f72b8c21a58dd1e17e615442bb0164d95",
+        "fetchedAt": "2026-12-22T15:55:11.488355+00:00",
         "method": "official-product-title",
         "text": "PLTR WeeklyPay™ ETF"
       }
@@ -2205,8 +2205,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/plty/",
-        "contentSha256": "f59692e23b23830e673f23867fcf56746d3a59fe01458048e6109ab12d6240c3",
-        "fetchedAt": "2026-12-21T17:57:29.266328+00:00",
+        "contentSha256": "b521a2504bf2a75825125e4326fef27d5c0454a5429f9b129efa5749b5d5f8a3",
+        "fetchedAt": "2026-12-22T15:55:19.647015+00:00",
         "method": "official-product-title",
         "text": "YieldMax PLTR Option Income Strategy ETF"
       }
@@ -2222,8 +2222,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/pltz/",
-        "contentSha256": "d503d2f0ba01cbd84c3f9c27b8a620d488bd9e3b1b563f4defe50cd70271d425",
-        "fetchedAt": "2026-12-21T17:57:41.372225+00:00",
+        "contentSha256": "cd14f97b19669bfe723bed4645a267d3b288302da4d38c40bf1493a2d49a4998",
+        "fetchedAt": "2026-12-22T15:55:32.741584+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short PLTR ETF"
       }
@@ -2239,8 +2239,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/plyy/",
-        "contentSha256": "4e31c01f319e56f634d56442a89c16a3a3f9e5d16cf1893ed2b2bf155ff5ced3",
-        "fetchedAt": "2026-12-21T17:57:11.996648+00:00",
+        "contentSha256": "656c9267e586bde8253ddddc88e0cbc92e7b3d1c254f972711f9eaea2fa61198",
+        "fetchedAt": "2026-12-22T15:55:01.594771+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ PLTR ETF (PLYY)"
       }
@@ -2256,8 +2256,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/ptir/",
-        "contentSha256": "5288624e32ffd3f334ea1b7e3ca68953ec3d727ab2f4404a124ef93962c657e1",
-        "fetchedAt": "2026-12-21T17:57:12.106836+00:00",
+        "contentSha256": "316259d46bd3ad412323f9d00429c9cf179233a548198968aaf38724c69871fa",
+        "fetchedAt": "2026-12-22T15:55:01.949207+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long PLTR Daily ETF (PTIR)"
       }
@@ -2273,8 +2273,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/pypy/",
-        "contentSha256": "d0e626cd15684dd0a5e1a8db32896351fde61be6fd2e7e0a2bdb42f2d3faac77",
-        "fetchedAt": "2026-12-21T17:57:29.466654+00:00",
+        "contentSha256": "e08e1e1d0592b670711d651608a2a55a800b79f04514afe93a960becbafd83f7",
+        "fetchedAt": "2026-12-22T15:55:19.672276+00:00",
         "method": "official-product-title",
         "text": "YieldMax PYPL Option Income Strategy ETF"
       }
@@ -2290,8 +2290,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/qbtz/",
-        "contentSha256": "87b28f42bab04a401f505ee0ae9dd0a282f5ca3fe48e1b84a17088b62e5a094b",
-        "fetchedAt": "2026-12-21T17:57:41.881225+00:00",
+        "contentSha256": "2f87974c2adcad62d2b95e90eb89420ebbbfd0edd8770ba0abadf902dcbb95d0",
+        "fetchedAt": "2026-12-22T15:55:33.382748+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short QBTS ETF"
       }
@@ -2307,8 +2307,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/qby/",
-        "contentSha256": "678342699eb9e4f5ffb59c93793106a15395f707bcdc304d1e2ab5ec17e387f0",
-        "fetchedAt": "2026-12-21T17:57:12.510335+00:00",
+        "contentSha256": "e53cbe93b4a80944a5e0b46dffefc53cf850c4c4159e3bcfe6fb45f784f49866",
+        "fetchedAt": "2026-12-22T15:55:02.103337+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ QBTS ETF (QBY)"
       }
@@ -2324,8 +2324,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily QCOM Bear 1X ETF"
       }
@@ -2341,8 +2341,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/qcml/",
-        "contentSha256": "632224b16f91045bc6648c113596d912066f90e3e2e4194cc78a613e8c105b20",
-        "fetchedAt": "2026-12-21T17:57:12.639720+00:00",
+        "contentSha256": "74745e0f715d8e570f2fb4345b4e163696f8b6c232f5056996f13d10a2227fc5",
+        "fetchedAt": "2026-12-22T15:55:02.208458+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long QCOM Daily ETF (QCML)"
       }
@@ -2358,8 +2358,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily QCOM Bull 2X ETF"
       }
@@ -2375,8 +2375,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/rbly/",
-        "contentSha256": "ca8bf607fcd04541cf385454c14e8e489c08ee9629418b5efa11d22a8f377ec5",
-        "fetchedAt": "2026-12-21T17:57:29.563279+00:00",
+        "contentSha256": "ade410e208d0d03a4649edc942422c27b049d3173863782f91d394f6bcd39e9b",
+        "fetchedAt": "2026-12-22T15:55:19.672140+00:00",
         "method": "official-product-title",
         "text": "YieldMax RBLX Option Income Strategy ETF"
       }
@@ -2392,8 +2392,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/rdtl/",
-        "contentSha256": "198b4d68576adbad80d58723b4fa7097ee0a98995a0628ff0ce4a952b9d049e6",
-        "fetchedAt": "2026-12-21T17:57:12.710039+00:00",
+        "contentSha256": "37dcb696a5c69655522f0d76fbc386b2eaea87e0d66233591e54a62b75c0f238",
+        "fetchedAt": "2026-12-22T15:55:02.561040+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long RDDT Daily ETF (RDTL)"
       }
@@ -2409,8 +2409,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/rdyy/",
-        "contentSha256": "bfb50ae8ba44bbbc63dc2f06061c715c1c1dcaae6516b47edf43d817bbac6bed",
-        "fetchedAt": "2026-12-21T17:57:29.568203+00:00",
+        "contentSha256": "71232899c9c88f87e7e5c13e6c5a200623178a9aa9b32597d43c53ab7d143078",
+        "fetchedAt": "2026-12-22T15:55:19.769953+00:00",
         "method": "official-product-title",
         "text": "YieldMax RDDT Option Income Strategy ETF"
       }
@@ -2426,8 +2426,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/rgtx/",
-        "contentSha256": "0f542636875542268ef73a489b410b4db10d144a5c43a8157d4e08311ce5c14d",
-        "fetchedAt": "2026-12-21T17:57:42.880200+00:00",
+        "contentSha256": "70ffaf34b734f50f22177844c6f50d3721abf26537490f44dcb1a1b5d281dde1",
+        "fetchedAt": "2026-12-22T15:55:34.593391+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long RGTI ETF"
       }
@@ -2443,8 +2443,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/rgtz/",
-        "contentSha256": "ca1b5930d16b8a35d263f8e58e7ef2b4794ebb99dd090c71c7b8e04493e7d460",
-        "fetchedAt": "2026-12-21T17:57:42.937988+00:00",
+        "contentSha256": "9fa992fa4afbecd095780d51775e3103e96a12630e516b61e7465e6d094b7d0a",
+        "fetchedAt": "2026-12-22T15:55:34.833252+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short RGTI ETF"
       }
@@ -2460,8 +2460,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/rgyy/",
-        "contentSha256": "84bf446ee6f9ba76a803edfc8cc8e6c14f3959ca654d9f580f560d52c15df550",
-        "fetchedAt": "2026-12-21T17:57:13.119330+00:00",
+        "contentSha256": "93bb452135b7c49055aa1e83560e00e814a72f4cc397b4e46e07357d5283763d",
+        "fetchedAt": "2026-12-22T15:55:02.608000+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ RGTI ETF (RGYY)"
       }
@@ -2477,8 +2477,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/riox/",
-        "contentSha256": "5cd6c22e57d9dbe228efe16350908f981b18dc69efc32b81fa26c3fea7cf754b",
-        "fetchedAt": "2026-12-21T17:57:43.191085+00:00",
+        "contentSha256": "f113a83246e57b6d6c7d903d4210e3b201c0de1c1714fe8354e62a569d6164d5",
+        "fetchedAt": "2026-12-22T15:55:34.967965+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long RIOT ETF"
       }
@@ -2494,8 +2494,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/rklx/",
-        "contentSha256": "ca1b3a9cb55071c0297e267b106ab4eb3d61879f573fce24e4e24922d33cda54",
-        "fetchedAt": "2026-12-21T17:57:43.315141+00:00",
+        "contentSha256": "d851895d2611eabc071679d5bc80f9b273158a03ee79fb153a7a548dda62ae61",
+        "fetchedAt": "2026-12-22T15:55:35.040687+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long RKLB ETF"
       }
@@ -2511,8 +2511,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/rtyy/",
-        "contentSha256": "c9232a7b198232e350b96fb373c3975bae6a53907428d5d868d41f9413d6b876",
-        "fetchedAt": "2026-12-21T17:57:13.204742+00:00",
+        "contentSha256": "336e5e5fa5d39e05b4fad7ea989ab2804f5560b5236b2d4b3bb418358d8fc5f1",
+        "fetchedAt": "2026-12-22T15:55:02.662938+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ RIOT ETF (RTYY)"
       }
@@ -2528,8 +2528,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily SHOP Bull 2X ETF"
       }
@@ -2545,8 +2545,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/smcl/",
-        "contentSha256": "ca16542287cfd5bb63c80c4cf149572168ba2f1e35394bb30f0af1992ae48ef9",
-        "fetchedAt": "2026-12-21T17:57:13.812541+00:00",
+        "contentSha256": "e8735ae3d87af719fce618a4efc05ad210c9f4c8001beebcbefa7543d2f87d7a",
+        "fetchedAt": "2026-12-22T15:55:03.663761+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long SMCI Daily ETF (SMCL)"
       }
@@ -2562,8 +2562,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/smcx/",
-        "contentSha256": "20ab3b04b866a241ed31ea9e79e2c0e728f0b4d4125f7cb21df66ac4ade6d202",
-        "fetchedAt": "2026-12-21T17:57:43.325530+00:00",
+        "contentSha256": "363d7cac3d469e5125f9780be484634445595bd4439255416980a8af6d46384f",
+        "fetchedAt": "2026-12-22T15:55:35.074692+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long SMCI ETF"
       }
@@ -2579,8 +2579,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/smcy/",
-        "contentSha256": "602cda35e4e84643b8c9d600d543da60b92becd6d0350191435dd6f5a719b061",
-        "fetchedAt": "2026-12-21T17:57:29.660908+00:00",
+        "contentSha256": "8204954c18ec1be3d65b1eb0e462e1e40b88fc1fd9240987c24b3d65599ab071",
+        "fetchedAt": "2026-12-22T15:55:20.080844+00:00",
         "method": "official-product-title",
         "text": "YieldMax SMCI Option Income Strategy ETF"
       }
@@ -2596,8 +2596,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/smcz/",
-        "contentSha256": "7f17f0ab9dd35c3a3e0b889a304acee5d5cfd81a13bca8d9ce20987979a8146a",
-        "fetchedAt": "2026-12-21T17:57:43.418925+00:00",
+        "contentSha256": "97aee68f6810ce700c29bfe6e1aac50516f8444f39eada5a600d9c1e56193d18",
+        "fetchedAt": "2026-12-22T15:55:35.287573+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short SMCI ETF"
       }
@@ -2613,8 +2613,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/smst/",
-        "contentSha256": "a11d68ab5c7c682c245d08955b2d362db2335fe403298970dd1ae047b737f6d6",
-        "fetchedAt": "2026-12-21T17:57:43.690711+00:00",
+        "contentSha256": "cb463a4082602ddf29f8c5d04c2309635e1fd42de5d0527c0ac7874bc8be5981",
+        "fetchedAt": "2026-12-22T15:55:35.692251+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short MSTR ETF"
       }
@@ -2630,8 +2630,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/smyy/",
-        "contentSha256": "41dc0721991db083161cc875d441b64f8762c9e031180def503f42a01ddd6ac0",
-        "fetchedAt": "2026-12-21T17:57:14.284086+00:00",
+        "contentSha256": "9bd96673e50185acd57fbd689363365f1402a45719bfedb2bcb719f486f80a5d",
+        "fetchedAt": "2026-12-22T15:55:03.709203+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ SMCI ETF (SMYY)"
       }
@@ -2647,8 +2647,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/snoy/",
-        "contentSha256": "1efdc14d90943b2bca4f4b22317171cf7aed0fc6e4a98d9cba37a43459c5f839",
-        "fetchedAt": "2026-12-21T17:57:29.861734+00:00",
+        "contentSha256": "d20f4558c2f4b87660e5c27ac2aeecf9d0ef32dd920bad79b38a59d7849d2e7f",
+        "fetchedAt": "2026-12-22T15:55:20.102464+00:00",
         "method": "official-product-title",
         "text": "YieldMax SNOW Option Income Strategy ETF"
       }
@@ -2664,8 +2664,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/sofx/",
-        "contentSha256": "0225ade79a70d6e5655dd94e8ea0280fe84f5a26e0414e3f36924bdfcb6c27c6",
-        "fetchedAt": "2026-12-21T17:57:44.037866+00:00",
+        "contentSha256": "bcdbc94d63a9e15f8edc6b0e53e89ae878d77367f8037316c5f7d77a9a140a15",
+        "fetchedAt": "2026-12-22T15:55:35.757887+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long SOFI ETF"
       }
@@ -2681,8 +2681,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/test/",
-        "contentSha256": "370ed643dd80b7d78a94417986aa86956a32959fe1c67e8c2188afda9482512f",
-        "fetchedAt": "2026-12-21T17:57:32.265532+00:00",
+        "contentSha256": "01757a5f6a414345c5422977e697e77825b2bdafcf6c7946582bd3e8bb83f6ae",
+        "fetchedAt": "2026-12-22T15:55:22.571681+00:00",
         "method": "official-product-title",
         "text": "YieldMax TSLA Performance & Distribution Target 25™ ETF"
       }
@@ -2698,8 +2698,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tmyy/",
-        "contentSha256": "46a9a055ab988efe0440c1aac93375f69eb5a6e6538a3ee48b15ca4a2d2f1828",
-        "fetchedAt": "2026-12-21T17:57:14.886403+00:00",
+        "contentSha256": "ead78b41bf357bb9048d53222d42f789a546f5d08a1622340d3f5fdb7e2e5b7e",
+        "fetchedAt": "2026-12-22T15:55:04.575045+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ TSM ETF (TMYY)"
       }
@@ -2715,8 +2715,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tqqy/",
-        "contentSha256": "21066e4688a57b70fa8742bae70bca009c0559287e0a9b8a6a42cf023ac2c330",
-        "fetchedAt": "2026-12-21T17:57:14.927156+00:00",
+        "contentSha256": "e68169607d8b0e3f7d32b90affb8f4b425848f375d11d416fd0775d293ad3658",
+        "fetchedAt": "2026-12-22T15:55:04.820007+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ QQQ ETF (TQQY)"
       }
@@ -2732,8 +2732,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tsdd/",
-        "contentSha256": "ba574bd1a2dce382b491e65511b1b2c90392f99444b1313c9ab3d6ce96ee37e3",
-        "fetchedAt": "2026-12-21T17:57:15.382027+00:00",
+        "contentSha256": "68fac086af6fcedda4a99ebd25edcde1bed2b1a289b99016f627baf71517618c",
+        "fetchedAt": "2026-12-22T15:55:04.820146+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Short TSLA Daily ETF (TSDD)"
       }
@@ -2749,8 +2749,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/tsii/",
-        "contentSha256": "d7b4971f1b66deab8a38bfc4c28c8030669a1a5bf85f387b18ef929c18c070eb",
-        "fetchedAt": "2026-12-21T17:57:49.162472+00:00",
+        "contentSha256": "1747edd725ea9f4b70d1140da5b741372742de544064854e30d97cef056d9d97",
+        "fetchedAt": "2026-12-22T15:55:42.151688+00:00",
         "method": "official-product-title",
         "text": "TSII - REX Tesla Enhanced Growth & Income ETF"
       }
@@ -2766,8 +2766,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tsl/",
-        "contentSha256": "dd048c21360b76341321bfce23d542d28d71884e0c6c2564bd30a4a3c416f271",
-        "fetchedAt": "2026-12-21T17:57:15.479259+00:00",
+        "contentSha256": "d1b15c56ac50e1211498da15ab1d6d5360a7d5df4e5e55bc162d337283d843f1",
+        "fetchedAt": "2026-12-22T15:55:05.072571+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 1.25x Long TSLA Daily ETF (TSL)"
       }
@@ -2783,8 +2783,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily TSLA Bull 2X ETF"
       }
@@ -2800,8 +2800,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.kurvinvest.com/etf/tslp",
-        "contentSha256": "40abf99740aef83d06ef9f501e3766f4444bd6be33ae83a0995cda7bd0c3ceed",
-        "fetchedAt": "2026-12-21T17:57:00.910077+00:00",
+        "contentSha256": "c1421b156a6088c9dfd8546f673b55577cdaaae4c5b272a2e9e6c3a72a0f98ed",
+        "fetchedAt": "2026-12-22T15:54:51.100464+00:00",
         "method": "official-product-title",
         "text": "Potential Benefits of the Kurv Yield Premium Strategy Tesla ETF"
       }
@@ -2817,8 +2817,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tslr/",
-        "contentSha256": "6594983d1dc30fe8e1afae09e33da1114024361d4c16f0f308a828bb99d69514",
-        "fetchedAt": "2026-12-21T17:57:15.496684+00:00",
+        "contentSha256": "6d54cd65373e7c741609a00f780acb8268f0defc6fa01e44f6c4ba3236dd07bd",
+        "fetchedAt": "2026-12-22T15:55:05.209197+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long TSLA Daily ETF (TSLR)"
       }
@@ -2834,8 +2834,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily TSLA Bear 1X ETF"
       }
@@ -2851,8 +2851,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.roundhillinvestments.com/etf/tslw/",
-        "contentSha256": "24cc8e8841915b8f4d153ab59b333d7467993abf1f8900578077286069793a6a",
-        "fetchedAt": "2026-12-21T17:57:21.421277+00:00",
+        "contentSha256": "a81f067ecd7ff2705689a0ca2cf28bb46ebc14b5d61ce0d206104e2067b4fdaa",
+        "fetchedAt": "2026-12-22T15:55:11.780536+00:00",
         "method": "official-product-title",
         "text": "TSLA WeeklyPay™ ETF"
       }
@@ -2868,8 +2868,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/tsly/",
-        "contentSha256": "3e44db2a16e10954ce3688bf996630330cc10a27701f2a3d9776d5fc2105233f",
-        "fetchedAt": "2026-12-21T17:57:29.962347+00:00",
+        "contentSha256": "d6a4266c07d4622f9241792766d5f30c9d2af2c58587f31b36eeae4ec19baf0f",
+        "fetchedAt": "2026-12-22T15:55:20.091323+00:00",
         "method": "official-product-title",
         "text": "YieldMax TSLA Option Income Strategy ETF"
       }
@@ -2885,8 +2885,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tsmu/",
-        "contentSha256": "93121e3f481948fa27cc1ebd0369e23575351c2f4734f5de1488728b1f6e9137",
-        "fetchedAt": "2026-12-21T17:57:15.481796+00:00",
+        "contentSha256": "97531df7139ea6fd82c341afd3569a2ffba62ed9af3861394de7d0cea4964b9c",
+        "fetchedAt": "2026-12-22T15:55:05.452870+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long TSM Daily ETF (TSMU)"
       }
@@ -2902,8 +2902,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily TSM Bull 2X ETF"
       }
@@ -2919,8 +2919,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/tsmy/",
-        "contentSha256": "43ddbee83c818d7615e8cc430209545e8550142cb7a4120e04f5895e49006bcb",
-        "fetchedAt": "2026-12-21T17:57:30.017105+00:00",
+        "contentSha256": "aa7ee83dddf8dfbf8d48ae73af65e058ea92b79689a34c659f53107f1e4de2a3",
+        "fetchedAt": "2026-12-22T15:55:20.180180+00:00",
         "method": "official-product-title",
         "text": "YieldMax TSM Option Income Strategy ETF"
       }
@@ -2936,8 +2936,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily TSM Bear 1X ETF"
       }
@@ -2953,8 +2953,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tsyy/",
-        "contentSha256": "4cc79a2cbd7a4cf6d8775fe29cf23d8884da10a307f2e48452187e6c9d8f6851",
-        "fetchedAt": "2026-12-21T17:57:15.923533+00:00",
+        "contentSha256": "50bb86b7f20bd870cb35619fc10785bf22ac1946ad6f869f50589bf2d9b735af",
+        "fetchedAt": "2026-12-22T15:55:05.397781+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ TSLA ETF (TSYY)"
       }
@@ -2987,8 +2987,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/ubrl/",
-        "contentSha256": "c52d0775432b05e0635074be20b354a3b93357e8e44e779b44229b4a47302f04",
-        "fetchedAt": "2026-12-21T17:57:16.068381+00:00",
+        "contentSha256": "5e065669b86fc3e308556cf8ddd5fb20fe20b7913377fce34dc160b678872cf5",
+        "fetchedAt": "2026-12-22T15:55:05.700516+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long Uber Daily ETF (UBRL)"
       }
@@ -3021,8 +3021,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/vrtl/",
-        "contentSha256": "cac87a316d79427a4cbfbe48a5eeb70635cf33af9025e5013b583135f45593c6",
-        "fetchedAt": "2026-12-21T17:57:16.489510+00:00",
+        "contentSha256": "9e9c80ff8e73a89cfd1bce5921ea285d057f9d369be0ce1f333e01a731b838da",
+        "fetchedAt": "2026-12-22T15:55:05.760874+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long VRT Daily ETF (VRTL)"
       }
@@ -3038,8 +3038,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/vstl/",
-        "contentSha256": "12f40ad7d4768c53bb6b674f4ee64cc5aff635db089c2670701aa17f76c2aeea",
-        "fetchedAt": "2026-12-21T17:57:45.038087+00:00",
+        "contentSha256": "232af467ede6bdbf06cca6fbb466989a6a6c4eae0d19f9555ec6c72908a83d1b",
+        "fetchedAt": "2026-12-22T15:55:37.111899+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long VST ETF (VSTL)"
       }
@@ -3055,8 +3055,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/wmti/",
-        "contentSha256": "0fb64ac14b5b8431be484aae912a64a0286db4071fbf90d05ecc66738e3ef2ad",
-        "fetchedAt": "2026-12-21T17:57:49.164569+00:00",
+        "contentSha256": "286fc60de5da67d2f554611881a247cc3f9609ffa01d523d942696bb9119fdf5",
+        "fetchedAt": "2026-12-22T15:55:42.262832+00:00",
         "method": "official-product-title",
         "text": "WMTI - REX Walmart Enhanced Growth & Income ETF"
       }
@@ -3072,8 +3072,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/wntr/",
-        "contentSha256": "4ff04d94fc2013da72c4e66cf9c7fb6af379398e0ef47223dcd4b2ec3994a5f4",
-        "fetchedAt": "2026-12-21T17:57:30.104620+00:00",
+        "contentSha256": "ef08870f5aa438a0795bc1e7fdb3b031d10fbc4f4a368ae53dfb6b925f9af57e",
+        "fetchedAt": "2026-12-22T15:55:20.488861+00:00",
         "method": "official-product-title",
         "text": "YieldMax MSTR Short Option Income Strategy ETF"
       }
@@ -3089,8 +3089,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/xomo/",
-        "contentSha256": "6b8861e1f4c324ddfa052bc21bc3e19ec1eea0fc4236dbd947d78987bd26c2ca",
-        "fetchedAt": "2026-12-21T17:57:30.267684+00:00",
+        "contentSha256": "1743066572cc89a4ba4d85a03178ea928467a1b3a9aa7a3bc5df634b00ce9df0",
+        "fetchedAt": "2026-12-22T15:55:20.503221+00:00",
         "method": "official-product-title",
         "text": "YieldMax XOM Option Income Strategy ETF"
       }
@@ -3106,8 +3106,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "598b3794f11e5ec731555ad7349d4b056a21e95b125024ad765ff4ef1bc398ed",
-        "fetchedAt": "2026-12-21T17:56:58.540840+00:00",
+        "contentSha256": "e15cd15c40ea3f3a1258bfd62ba539dba1832cff5f5451e52304828c4bfdb4b8",
+        "fetchedAt": "2026-12-22T15:54:48.806131+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily XOM Bull 2X ETF"
       }
@@ -3123,8 +3123,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/xyzy/",
-        "contentSha256": "a0759514e0221a321377b850a0f16bc874438637498ece821abb7026388e6304",
-        "fetchedAt": "2026-12-21T17:57:30.374544+00:00",
+        "contentSha256": "2b524b3fdccad19be2a4b6e7f66932232591bd18eaada175a6618c8b33a1c925",
+        "fetchedAt": "2026-12-22T15:55:20.514762+00:00",
         "method": "official-product-title",
         "text": "YieldMax XYZ Option Income Strategy ETF"
       }
@@ -3140,8 +3140,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/yskh/",
-        "contentSha256": "ab3ff98b8917871536be9137bc35b1a2a9010198a7b80a7dd5bfb68f42ff534a",
-        "fetchedAt": "2026-12-21T17:57:30.671600+00:00",
+        "contentSha256": "33aa6a7e39f430895c0b1986214d5295fbab63c720df0c15db1bb92c85fa5cca",
+        "fetchedAt": "2026-12-22T15:55:20.910390+00:00",
         "method": "official-product-title",
         "text": "YieldMax SKHY Option Income Strategy ETF"
       }
@@ -3157,8 +3157,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/yspy/",
-        "contentSha256": "67a4ba76b725fd5592c99e6ccdd92c7dab8c87f5d2fae7e30ae1429fee992c17",
-        "fetchedAt": "2026-12-21T17:57:17.029302+00:00",
+        "contentSha256": "dc7e57e68842e0317385d0a2a87690eccb689f47804750de245bd9d5ecb0d94f",
+        "fetchedAt": "2026-12-22T15:55:06.556990+00:00",
         "method": "official-product-title",
         "text": "GraniteShares YieldBOOST™ SPY ETF (YSPY)"
       }

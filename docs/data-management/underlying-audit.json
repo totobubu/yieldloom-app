@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "scope": "All catalog entries with an issuer or ETF in the name; not all are single-stock ETFs",
-  "generatedAt": "2026-12-25T15:47:31.448052+00:00",
+  "generatedAt": "2026-12-28T19:08:29.963634+00:00",
   "summary": {
     "catalogInstruments": 2175,
     "etfsAudited": 1603,
@@ -187,8 +187,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/aapx/",
-        "contentSha256": "7b9c27a4674f40df20a072f8432ee7624fb6267fe09aed75e7208ce0181755e5",
-        "fetchedAt": "2026-12-25T15:47:26.179018+00:00",
+        "contentSha256": "ceae6bac46d2ade70ced50c7d1357f7e609603faff365ffeb2153118ca63e0bb",
+        "fetchedAt": "2026-12-28T19:08:23.520273+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long Apple Daily Target ETF"
       }
@@ -204,8 +204,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily ADBE Bull 2X ETF"
       }
@@ -221,8 +221,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/ahd/",
-        "contentSha256": "91ba8bcd9a6a51de3cef579d605db4b2aa7d4f3db8401faea2e9ae8572ddc981",
-        "fetchedAt": "2026-12-25T15:45:51.015475+00:00",
+        "contentSha256": "21e5fed6973da845f926848ecbf240d6c143213e1b98df3273a59593616eabc3",
+        "fetchedAt": "2026-12-28T19:07:29.100204+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable HOOD ETF"
       }
@@ -238,8 +238,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/ama/",
-        "contentSha256": "8951a82281171a6c5641cdea62a504714265a2d2eb945f1cb89b09e8fb2de321",
-        "fetchedAt": "2026-12-25T15:46:26.828052+00:00",
+        "contentSha256": "656d33175fa83612bc66640f559193189dfcdb48c2ff9f8cfbaa8625fd57e4ae",
+        "fetchedAt": "2026-12-28T19:08:06.743833+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long AMAT ETF"
       }
@@ -255,8 +255,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/anv/",
-        "contentSha256": "2367841e16370468bf1442df4778080a86520dae0f20930962897ede687ac062",
-        "fetchedAt": "2026-12-25T15:45:51.609280+00:00",
+        "contentSha256": "9676ec5a3372b9e163b18031e1a2c0356a249a43d2e58859e5fa04315b5159da",
+        "fetchedAt": "2026-12-28T19:07:30.019830+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable NVDA ETF"
       }
@@ -272,8 +272,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/aphu/",
-        "contentSha256": "a2132836da837388e200ec90888f903058984506526d3d785407081f257cbda5",
-        "fetchedAt": "2026-12-25T15:47:27.376568+00:00",
+        "contentSha256": "24f7070d201878fc99eb13c883bd695b701888944dc4a135de20b01beb0668e2",
+        "fetchedAt": "2026-12-28T19:08:24.639755+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long APH Daily Target ETF"
       }
@@ -289,8 +289,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily ASML Bull 2X ETF"
       }
@@ -306,8 +306,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/atc/",
-        "contentSha256": "e204b5b7d0c0d87bd70d4a6078104fb21ed7f9a6d51b76fa09c1153ded91bf7b",
-        "fetchedAt": "2026-12-25T15:45:51.852446+00:00",
+        "contentSha256": "32eed2cdb6728e32fe5f3ae84ee436203b741e74ec12044f418c91843f0bd32f",
+        "fetchedAt": "2026-12-28T19:07:30.103221+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable COIN ETF"
       }
@@ -323,8 +323,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily BABA Bull 2X ETF"
       }
@@ -340,8 +340,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/bmnz/",
-        "contentSha256": "8d5267f72acd7441f8a38b930430a3c022f2d6a03a36e0fa1a8d8d467ff9de15",
-        "fetchedAt": "2026-12-25T15:46:35.633177+00:00",
+        "contentSha256": "cdb28d6da7f67ff7fa2c2a5532b629d9e59c4e16ac8edb3a6e0776bab12008bf",
+        "fetchedAt": "2026-12-28T19:08:07.740921+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short BMNR ETF"
       }
@@ -357,8 +357,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/ccup/",
-        "contentSha256": "4b4ed153a637e688d0d3405b53dbd2386b450044a120e23fadf7e9e0cf4693f0",
-        "fetchedAt": "2026-12-25T15:47:25.356238+00:00",
+        "contentSha256": "586e3d723c2bd27b39407d6506508621300d81656927fe9d132d803cb7af4fce",
+        "fetchedAt": "2026-12-28T19:08:22.775345+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long CRCL Daily Target ETF"
       }
@@ -374,8 +374,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily COIN Bull 2X ETF"
       }
@@ -391,8 +391,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/cord/",
-        "contentSha256": "63fdbf1ceb6bc3ab83d927ac3ddcb82a2ec119a5e036420fba32b969aa38426f",
-        "fetchedAt": "2026-12-25T15:47:25.340481+00:00",
+        "contentSha256": "c378a45ee84adddff8ddba11d80e1d2f793775402cab1c06830108f19af14cef",
+        "fetchedAt": "2026-12-28T19:08:22.756064+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Inverse CRWV Daily Target ETF"
       }
@@ -408,8 +408,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/crcd/",
-        "contentSha256": "d3cefd2a2d0a358f119a550128ff6e79ddbc709cb7bd4e50cd3b89a23db19dae",
-        "fetchedAt": "2026-12-25T15:47:25.340750+00:00",
+        "contentSha256": "80bc0d3e8452975d1bb7a65c5fa50855b7c2965fd22270094295b1bdea2c1b82",
+        "fetchedAt": "2026-12-28T19:08:22.825766+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Inverse CRCL Daily Target ETF"
       }
@@ -425,8 +425,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/crwu/",
-        "contentSha256": "cbe03dbb5f7c72f7006936e1b5f639c3f4cde1b2dc862da848ec72135d470357",
-        "fetchedAt": "2026-12-25T15:47:25.217206+00:00",
+        "contentSha256": "ae8b14c320c4129b600e495722cfbf97d376984a2cf136c3e33c394de76c911f",
+        "fetchedAt": "2026-12-28T19:08:22.724937+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long CRWV Daily Target ETF"
       }
@@ -442,8 +442,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/damd/",
-        "contentSha256": "547bfa4b6e977a70bf1daf8046a3d8f0cb61093f1ceb0ab714e30f61d408eabb",
-        "fetchedAt": "2026-12-25T15:46:33.668705+00:00",
+        "contentSha256": "dd98743c054baa9ded7d0a95f0bfcfd951d2c9a190097561d2a26268f61caea8",
+        "fetchedAt": "2026-12-28T19:08:08.876387+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short AMD ETF"
       }
@@ -459,8 +459,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/dau/",
-        "contentSha256": "a063ddf0ca4d87d8f3faab83281b84b7db6141e931d3f00f111019cffe7817f1",
-        "fetchedAt": "2026-12-25T15:45:54.042988+00:00",
+        "contentSha256": "b0103424c5c7701fd38d4f7eb910cde928c090232f9763e7c277b85bd15570be",
+        "fetchedAt": "2026-12-28T19:07:32.403648+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable AMD ETF"
       }
@@ -476,8 +476,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/gmeu/",
-        "contentSha256": "c548e95a545161915e71e67cac698a2a275a1cf927b4155ef1dabef14d0a471c",
-        "fetchedAt": "2026-12-25T15:47:25.705058+00:00",
+        "contentSha256": "e58b66018884764b41303ba3bfcc29ea8594dcc65c9f87ae134c7cb9748921de",
+        "fetchedAt": "2026-12-28T19:08:23.192018+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long GME Daily Target ETF"
       }
@@ -493,8 +493,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/gou/",
-        "contentSha256": "370a797596c25c347b3274ac60b896af64ab5ec83d4ea02cc946acf73ce988b7",
-        "fetchedAt": "2026-12-25T15:45:55.479329+00:00",
+        "contentSha256": "d2413ade45537fa9f5994a5ecf4ac70eb8853db6e01a64e726130215765d3605",
+        "fetchedAt": "2026-12-28T19:07:33.900430+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long GOOGL Daily ETF (GOU)"
       }
@@ -510,8 +510,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily HOOD Bull 2X ETF"
       }
@@ -527,8 +527,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/hynx/",
-        "contentSha256": "872c709111542c2eb41be0754f00b991b5594665aa2a48845120e4e77180178e",
-        "fetchedAt": "2026-12-25T15:47:24.138685+00:00",
+        "contentSha256": "9b4d687740cb213836f7f4dd4f354350f0fa109c2961b0b577eb7ea1c1c36cfe",
+        "fetchedAt": "2026-12-28T19:08:21.620781+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long SKHY Daily Target ETF"
       }
@@ -544,8 +544,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://yieldmaxetfs.com/our-etfs/inyy/",
-        "contentSha256": "48ec3b376a5df9a55f2a112da89e0524facd89359616fd6161586e88d31638d6",
-        "fetchedAt": "2026-12-25T15:46:15.776972+00:00",
+        "contentSha256": "6fa1363988794f49878f62d12fdbae87f8457b364c40ccd71705619e4f736567",
+        "fetchedAt": "2026-12-28T19:07:57.824669+00:00",
         "method": "official-product-title",
         "text": "YieldMax INTC Option Income Strategy ETF"
       }
@@ -561,8 +561,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily INTC Bull 2X ETF"
       }
@@ -578,8 +578,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/mea/",
-        "contentSha256": "734b3503a854cc7c68142720513ffbb530f947ee103bde8ee6d8b3cbc69c09a6",
-        "fetchedAt": "2026-12-25T15:45:56.862471+00:00",
+        "contentSha256": "0f2278309a9b3e8ae4197469eb27f897fff805faf9d705fbb63823a0d3618dca",
+        "fetchedAt": "2026-12-28T19:07:35.568198+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable META ETF"
       }
@@ -595,8 +595,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/mra/",
-        "contentSha256": "3e734fb729fe6fe56a5e9e37c99aac21db19a175b6082cbd5f4ea6b8751e5e54",
-        "fetchedAt": "2026-12-25T15:45:57.166948+00:00",
+        "contentSha256": "7ad6a448937390e45b9adfb8cedc6d08f7598fa23af3d5ad2493bc94d36bcbe0",
+        "fetchedAt": "2026-12-28T19:07:35.717415+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable MARA ETF"
       }
@@ -612,8 +612,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/mrnx/",
-        "contentSha256": "895bf1326d27733822ea12ff3bd46424e7087266aa12239f14bcdaff0dd4d76f",
-        "fetchedAt": "2026-12-25T15:46:44.349029+00:00",
+        "contentSha256": "bcbd17c3f1b4b373618ec731e9119e289bacc1e000e88eb433a3b42d4b5a3926",
+        "fetchedAt": "2026-12-28T19:08:11.421748+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long MRNA ETF"
       }
@@ -629,8 +629,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily MRVL Bull 2X ETF"
       }
@@ -646,8 +646,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/msfx/",
-        "contentSha256": "c8808cecc2d37a3c248ad2802ad0c200476293f6776ba37df7811cc01eff85ae",
-        "fetchedAt": "2026-12-25T15:47:26.219710+00:00",
+        "contentSha256": "fca19c7d1c3d585268c56ab63f57c3db86d6c3d48717ba38b54ba809f24d7df5",
+        "fetchedAt": "2026-12-28T19:08:23.570402+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long Microsoft Daily Target ETF"
       }
@@ -663,8 +663,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/msr/",
-        "contentSha256": "4106234d65c5ca1e8a43e0f8f0cdab20236258a126fd2502105c03eca54188d5",
-        "fetchedAt": "2026-12-25T15:45:57.480000+00:00",
+        "contentSha256": "cc6b0bb24c8a08b61d19ddf4f7e6a26910e3c7d9630c4be03df3095eea3ca0f0",
+        "fetchedAt": "2026-12-28T19:07:36.133022+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable MSTR ETF"
       }
@@ -680,8 +680,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/mstz/",
-        "contentSha256": "66b9deace14d00f99f4c4c7651574c07fe9e51c0d7bac14af0ad3e888786cfc9",
-        "fetchedAt": "2026-12-25T15:47:24.171959+00:00",
+        "contentSha256": "b37b2894c9ab2b99582cfc676d088d012ca9a19f4a058c930205cbcf32c22e49",
+        "fetchedAt": "2026-12-28T19:08:21.691959+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Inverse MSTR Daily Target ETF"
       }
@@ -697,8 +697,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/muz/",
-        "contentSha256": "e03c534676e0727e009d89e20d27c308e1b5d67f9667426fab7c2aac15ee6434",
-        "fetchedAt": "2026-12-25T15:46:47.171467+00:00",
+        "contentSha256": "98786caf677ffc3c2197782074da10dac3b09a11f126f6a9bfacf9d138383b8e",
+        "fetchedAt": "2026-12-28T19:08:12.201420+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Short MU ETF"
       }
@@ -714,8 +714,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/nflu/",
-        "contentSha256": "b67c7afecf7c82b376bec351b79a044c0d4e45aab12c83ce525479b4c874e5b9",
-        "fetchedAt": "2026-12-25T15:47:25.845230+00:00",
+        "contentSha256": "187f41da853b11e0c3b78e8d61bc4520ef86d01df738832589571b2f0316f646",
+        "fetchedAt": "2026-12-28T19:08:23.133410+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long NFLX Daily Target ETF"
       }
@@ -731,8 +731,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/ntal/",
-        "contentSha256": "7d9d3c262e904d1e8c6040685586060bf2e829fae1ecd092201560780c9d408d",
-        "fetchedAt": "2026-12-25T15:45:58.825052+00:00",
+        "contentSha256": "e27712262905ded46f30dcff8b82c9543da7eb8642c7bd426ae4e76ca3f78de5",
+        "fetchedAt": "2026-12-28T19:07:37.251399+00:00",
         "method": "official-product-title",
         "text": "GraniteShares 2x Long NTAP Daily ETF (NTAL)"
       }
@@ -748,8 +748,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/nvdq/",
-        "contentSha256": "1d6cb0c0e0ff39831f341aec8c07ebb75502306eb4945812484ee2348fdb5da3",
-        "fetchedAt": "2026-12-25T15:47:24.515866+00:00",
+        "contentSha256": "2ad128bb9901caae83bb6357a4b2e6c9b684828abf8871a42504e37d891b3826",
+        "fetchedAt": "2026-12-28T19:08:22.010005+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Inverse NVIDIA Daily Target ETF"
       }
@@ -765,8 +765,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/nvdx/",
-        "contentSha256": "8597e59b152cfafb443a5ab1b65618e33826690f44fcca8be152d2badd05868f",
-        "fetchedAt": "2026-12-25T15:47:24.492182+00:00",
+        "contentSha256": "b1065284ebb3be8f59fbbe831e87f1f24dcf84b607d9698bf02c04c90b970a43",
+        "fetchedAt": "2026-12-28T19:08:21.982054+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long NVIDIA Daily Target ETF"
       }
@@ -782,8 +782,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily ORCL Bear 1X ETF"
       }
@@ -799,8 +799,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily ORCL Bull 2X ETF"
       }
@@ -816,8 +816,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/pla/",
-        "contentSha256": "778d5236bc2130d8e6121ef0ee1f8c181f238f8b811a2e7a6250899967f95e91",
-        "fetchedAt": "2026-12-25T15:45:59.874803+00:00",
+        "contentSha256": "8201498d864aa10787e44302c02fcb787a67b2699195f3572f73b7d9020ab834",
+        "fetchedAt": "2026-12-28T19:07:38.142962+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable PLTR ETF"
       }
@@ -833,8 +833,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily PYPL Bull 2X ETF"
       }
@@ -850,8 +850,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/rblu/",
-        "contentSha256": "5c4982b0dba5a57ede50a1aa2d1a967b5ea3815a76522eca639be90873b6b86e",
-        "fetchedAt": "2026-12-25T15:47:26.372108+00:00",
+        "contentSha256": "5abb60bf00e7855bc34ad8603511de5128e6b7b8e15408fea2fff302b704ecd5",
+        "fetchedAt": "2026-12-28T19:08:23.839295+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long RBLX Daily Target ETF"
       }
@@ -867,8 +867,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/robn/",
-        "contentSha256": "dfeb1ab05fddab94a2f6e87a9594cb332516494786581256eba0e1a13f38054f",
-        "fetchedAt": "2026-12-25T15:47:25.560067+00:00",
+        "contentSha256": "d4886db135a99faa6c9fbbb15762cdc28d268fa821f1e17d25314a9e6f58ba34",
+        "fetchedAt": "2026-12-28T19:08:23.093645+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long HOOD Daily Target ETF"
       }
@@ -884,8 +884,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/sca/",
-        "contentSha256": "8cdaa6fb31f77283da2e45508c05092b176b03fd8e116ee1cc97319d910bf29f",
-        "fetchedAt": "2026-12-25T15:46:01.536158+00:00",
+        "contentSha256": "f2195bd84c85f898f891e3ca3d9c0f4de8e16c2eb029de39ab0acc1e06108c78",
+        "fetchedAt": "2026-12-28T19:07:39.894415+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable SMCI ETF"
       }
@@ -901,8 +901,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/smup/",
-        "contentSha256": "1c08f90b5193efa8b1271c5eb1fcecd49b331c857c101dffe06175a6574f16bc",
-        "fetchedAt": "2026-12-25T15:47:26.830415+00:00",
+        "contentSha256": "40040eb1e0bfe5cd39c08999228b8b2daed6b50850eb017d2f5430d6a3e2c3a3",
+        "fetchedAt": "2026-12-28T19:08:24.237281+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long SMR Daily Target ETF"
       }
@@ -918,8 +918,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/sndu/",
-        "contentSha256": "043c3e657323fca5e7455747c4c3173a5eeff2430a050044c2dadd14b7e57155",
-        "fetchedAt": "2026-12-25T15:47:24.848926+00:00",
+        "contentSha256": "e3faf0cd07b2b579e91a8925839c45eea42459545be345932df9796095bad44a",
+        "fetchedAt": "2026-12-28T19:08:22.340531+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long Sandisk ETF"
       }
@@ -935,8 +935,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/snou/",
-        "contentSha256": "d70eee44b21368eb8754c69f8caba24bd8a5fb4924991db2187b5bd72be621cb",
-        "fetchedAt": "2026-12-25T15:47:27.055624+00:00",
+        "contentSha256": "91e4ab2a126d64b08c4dec3a9a635381052cdfa9b8b89cd6908fb3b18403a925",
+        "fetchedAt": "2026-12-28T19:08:24.266814+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long SNOW Daily Target ETF"
       }
@@ -952,8 +952,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily SOFI Bull 2X ETF"
       }
@@ -969,8 +969,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.defianceetfs.com/stxl/",
-        "contentSha256": "4d659651200831fd08edfd4fdb213ab2e46f2d039112fe77f918d9e39191004a",
-        "fetchedAt": "2026-12-25T15:47:12.242731+00:00",
+        "contentSha256": "1259fca827ef56d054e82dc5b9435e21f68527dee47528c19ef2d1c8bc846ddf",
+        "fetchedAt": "2026-12-28T19:08:15.932511+00:00",
         "method": "official-product-title",
         "text": "Defiance Daily Target 2X Long STX ETF"
       }
@@ -986,8 +986,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://graniteshares.com/etfs/tla/",
-        "contentSha256": "cb5f44f42bb497e1a562d23274fa2df6a44ce992ef60e3ff4719503dfbdc35ed",
-        "fetchedAt": "2026-12-25T15:46:03.439715+00:00",
+        "contentSha256": "1a67d9bf928fbbc92c444c81c5cde323c5b983a8693ec25d9729038e71df36cb",
+        "fetchedAt": "2026-12-28T19:07:41.126499+00:00",
         "method": "official-product-title",
         "text": "GraniteShares Autocallable TSLA ETF"
       }
@@ -1003,8 +1003,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/tslt/",
-        "contentSha256": "4caa779feaf7e74c912c8121983e38759ada7a6659f9e65698a9a3ce6caffd50",
-        "fetchedAt": "2026-12-25T15:47:24.506957+00:00",
+        "contentSha256": "6ee02fd3a0bce0d8ae30bd8bedf1b745dd84957317a4e00e48a1e6d98825fd5c",
+        "fetchedAt": "2026-12-28T19:08:22.010143+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long Tesla Daily Target ETF"
       }
@@ -1020,8 +1020,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/tslz/",
-        "contentSha256": "8c36e04cac596707ee70c3daf85788e7da250f071faba380cc7c758ce5ec6bfc",
-        "fetchedAt": "2026-12-25T15:47:24.531315+00:00",
+        "contentSha256": "363f57a98d5c22f7dcb279522c0404f1c407b4a6a3653df5c9b0e58cd419983e",
+        "fetchedAt": "2026-12-28T19:08:22.055588+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Inverse Tesla Daily Target ETF"
       }
@@ -1037,8 +1037,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.rexshares.com/ttdu/",
-        "contentSha256": "56f381b79b40b3bcffa87b1e94c4a3d25ce8185240af68ded8b3ee1a52b3b672",
-        "fetchedAt": "2026-12-25T15:47:26.645389+00:00",
+        "contentSha256": "9cf04aacd36f6f7b8668490c42de9e5ef321a29a6d563428ca511c9998f01b69",
+        "fetchedAt": "2026-12-28T19:08:23.920383+00:00",
         "method": "official-product-title",
         "text": "T-REX 2X Long TTD Daily Target ETF"
       }
@@ -1054,8 +1054,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily TXN Bull 2X ETF"
       }
@@ -1071,8 +1071,8 @@
       "verificationStatus": "official",
       "evidence": {
         "url": "https://www.direxion.com/single-stock-etfs",
-        "contentSha256": "898e7ef10c885bb445763d7b6d85fe002fec45e920e62bc40e625dabd779d919",
-        "fetchedAt": "2026-12-25T15:45:46.984130+00:00",
+        "contentSha256": "a786dd6e998d3294799fc1e2397ba54d266a660b43b8c7ad83367d507eee3d49",
+        "fetchedAt": "2026-12-28T19:07:16.130588+00:00",
         "method": "official-catalog-row",
         "text": "Direxion Daily UNH Bull 2X ETF"
       }

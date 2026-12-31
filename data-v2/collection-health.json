@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "providers": {
     "direxion": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastSuccessAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastCompleteAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastSuccessAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastCompleteAt": "2026-12-31T16:29:29.319176+00:00",
       "lastHealthyLinkCount": 51,
       "verifiedLinks": 51,
       "products": 56,
@@ -14,20 +14,20 @@
       "status": "healthy"
     },
     "kurv": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastSuccessAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastCompleteAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastSuccessAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastCompleteAt": "2026-12-31T16:29:29.319176+00:00",
       "lastHealthyLinkCount": 6,
       "verifiedLinks": 6,
-      "products": 17,
+      "products": 19,
       "failureCount": 0,
       "coverageDrop": false,
       "consecutiveFailedRuns": 0,
       "status": "healthy"
     },
     "graniteshares": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastSuccessAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastSuccessAt": "2026-12-31T16:29:29.319176+00:00",
       "lastCompleteAt": null,
       "lastHealthyLinkCount": 0,
       "verifiedLinks": 68,
@@ -38,9 +38,9 @@
       "status": "degraded"
     },
     "roundhill": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastSuccessAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastCompleteAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastSuccessAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastCompleteAt": "2026-12-31T16:29:29.319176+00:00",
       "lastHealthyLinkCount": 14,
       "verifiedLinks": 14,
       "products": 65,
@@ -50,8 +50,8 @@
       "status": "healthy"
     },
     "yieldmax": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastSuccessAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastSuccessAt": "2026-12-31T16:29:29.319176+00:00",
       "lastCompleteAt": null,
       "lastHealthyLinkCount": 0,
       "verifiedLinks": 39,
@@ -62,8 +62,8 @@
       "status": "degraded"
     },
     "defiance": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastSuccessAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastSuccessAt": "2026-12-31T16:29:29.319176+00:00",
       "lastCompleteAt": null,
       "lastHealthyLinkCount": 0,
       "verifiedLinks": 29,
@@ -74,8 +74,8 @@
       "status": "degraded"
     },
     "rex": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
-      "lastSuccessAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
+      "lastSuccessAt": "2026-12-31T16:29:29.319176+00:00",
       "lastCompleteAt": null,
       "lastHealthyLinkCount": 0,
       "verifiedLinks": 26,
@@ -86,7 +86,7 @@
       "status": "degraded"
     },
     "proshares": {
-      "lastAttemptAt": "2026-12-30T16:12:02.506820+00:00",
+      "lastAttemptAt": "2026-12-31T16:29:29.319176+00:00",
       "lastSuccessAt": null,
       "lastCompleteAt": null,
       "lastHealthyLinkCount": 0,
@@ -94,7 +94,7 @@
       "products": 0,
       "failureCount": 1,
       "coverageDrop": false,
-      "consecutiveFailedRuns": 53,
+      "consecutiveFailedRuns": 54,
       "status": "failed"
     }
   }
